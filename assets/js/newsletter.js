@@ -27,7 +27,7 @@ var CLS_SOFT_NEWSLETTER_ENDPOINT = "";
   /* While no endpoint is set the form cannot record anything, so it must not
      claim it did. It opens a prefilled email to this address instead — the one
      the rest of the site already uses for enquiries. */
-  var FALLBACK_TO = "sales@paypeople.pk";
+  var FALLBACK_TO = "sales@cls-soft.de";
 
   function setUp(form) {
     var field = form.elements.namedItem("email");

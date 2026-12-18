@@ -27,7 +27,7 @@ var CLS_SOFT_DEMO_ENDPOINT = "";
   /* While no endpoint is set the form cannot file a request, so it must not
      say it did. It opens a prefilled email to this address instead — the one
      the rest of the site already uses for enquiries. */
-  var FALLBACK_TO = "sales@paypeople.pk";
+  var FALLBACK_TO = "sales@cls-soft.de";
   /* every wa.me link on the site was pointed at "#" at the owner’s request,
      so the one this panel builds goes nowhere either */
   var WHATSAPP = "#";
