@@ -1,0 +1,1 @@
+try{document.documentElement.dataset.paypeopleTheme=localStorage.getItem('paypeople-theme')==='dark'?'dark':'light'}catch{document.documentElement.dataset.paypeopleTheme='light'}

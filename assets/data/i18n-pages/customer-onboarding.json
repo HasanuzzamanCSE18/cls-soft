@@ -1,0 +1,72 @@
+{
+  "_note": "DRAFT German for customer-onboarding.html — needs native review. Pakistani content AS-IS and flagged: EOBI + 'social security' (provincial), phone +92 300 0800498, implementation lead 'Muhammad Rashid' (name kept). FAQ A6 still references a Help Centre/Support Hub (legacy English content — translated as-is, not content-edited). Company names (Amreli Steels, Germany Lubricants Pvt Ltd) kept English. Shared chrome/CTAs/story-band + 'About CLS-Soft', 'Overview', customer-logo band, Amreli & Germany-Lubricants story bodies, 'Steel Manufacturing', 'Lubricants Manufacturing', 'Read story', 'All Customer Stories', 'WhatsApp', 'Chat on WhatsApp' from i18n-common.json.",
+  "text": {
+    "Steps": "Schritte",
+    "What’s Included": "Was enthalten ist",
+    "After Go-Live": "Nach dem Go-Live",
+    "Customer Onboarding": "Kunden-Onboarding",
+    "How We Onboard You": "Wie wir Sie onboarden",
+    "Most HR teams go live within a few weeks. Our implementation team sets up your company, imports your employee data and checks your first payroll with you before you go live.": "Die meisten HR-Teams gehen innerhalb weniger Wochen live. Unser Implementierungsteam richtet Ihr Unternehmen ein, importiert Ihre Mitarbeiterdaten und prüft Ihren ersten Lohnlauf gemeinsam mit Ihnen, bevor Sie live gehen.",
+    "See the Steps": "Die Schritte ansehen",
+    "Data Import Included": "Datenimport inklusive",
+    "Parallel Pay Cycle": "Paralleler Lohnlauf",
+    "Local Support": "Lokaler Support",
+    "Step by Step": "Schritt für Schritt",
+    "From Demo to Your First Payroll": "Von der Demo bis zu Ihrem ersten Lohnlauf",
+    "A clear path, with the CLS-Soft team alongside you at every step.": "Ein klarer Weg, mit dem CLS-Soft-Team an Ihrer Seite bei jedem Schritt.",
+    "Step": "Schritt",
+    "Plan Your Setup": "Planen Sie Ihre Einrichtung",
+    "We agree the modules you start with and a timeline that fits your company size.": "Wir vereinbaren die Module, mit denen Sie starten, und einen Zeitplan, der zu Ihrer Unternehmensgröße passt.",
+    "Set Up Your Company": "Richten Sie Ihr Unternehmen ein",
+    "We configure shifts, leave and holiday rules, and salary structures.": "Wir konfigurieren Schichten, Urlaubs- und Feiertagsregeln sowie Gehaltsstrukturen.",
+    "Import Your Data": "Importieren Sie Ihre Daten",
+    "Employee records, leave balances and open loans move in through standard templates.": "Mitarbeiterakten, Urlaubssalden und offene Darlehen werden über Standardvorlagen übernommen.",
+    "Connect Attendance": "Anwesenheit verbinden",
+    "Attendance devices are linked so attendance flows into leave and payroll.": "Anwesenheitsgeräte werden verknüpft, sodass die Anwesenheit in Urlaub und Lohn einfließt.",
+    "Test, Then Go Live": "Testen, dann live gehen",
+    "We run a parallel pay cycle with you and go live once results match.": "Wir führen einen parallelen Lohnlauf mit Ihnen durch und gehen live, sobald die Ergebnisse übereinstimmen.",
+    "Handled by Our Implementation Team": "Von unserem Implementierungsteam betreut",
+    "Onboarding is led by our implementation team, so your HR and finance staff aren’t left to configure the system alone.": "Das Onboarding wird von unserem Implementierungsteam geleitet, sodass Ihr HR- und Finanzpersonal das System nicht allein konfigurieren muss.",
+    "Data Import": "Datenimport",
+    "Standard templates for employee master data, leave balances and loan ledgers": "Standardvorlagen für Mitarbeiterstammdaten, Urlaubssalden und Darlehenskonten",
+    "Germany Payroll Rules": "Lohnregeln für Deutschland",
+    "Tax, EOBI and social security set up for your pay run": "Steuer, EOBI und Sozialversicherung für Ihren Lohnlauf eingerichtet",
+    "Compare results with your current method before go-live": "Vergleichen Sie die Ergebnisse vor dem Go-Live mit Ihrer aktuellen Methode",
+    "Employee App": "Mitarbeiter-App",
+    "Self-service for employees and approvals for managers": "Self-Service für Mitarbeitende und Freigaben für Manager",
+    "Real Setups": "Echte Einrichtungen",
+    "How Customers Went Live": "Wie Kunden live gegangen sind",
+    "Support When You Need It": "Support, wenn Sie ihn brauchen",
+    "Help stays close after your first payroll.": "Hilfe bleibt auch nach Ihrem ersten Lohnlauf in der Nähe.",
+    "Message us on +92 300 0800498 for quick answers.": "Schreiben Sie uns unter +92 300 0800498 für schnelle Antworten.",
+    "Plan Your Go-Live With Us": "Planen Sie Ihr Go-Live mit uns",
+    "Book a demo and we’ll map out the setup steps and timeline for your organisation.": "Buchen Sie eine Demo und wir skizzieren die Einrichtungsschritte und den Zeitplan für Ihre Organisation."
+  },
+  "attr": {
+    "How We Onboard You highlights": "Höhepunkte „Wie wir Sie onboarden“",
+    "CLS-Soft company setup screen with leave, payroll and approval settings": "CLS-Soft-Unternehmenseinrichtungsbildschirm mit Urlaubs-, Lohn- und Freigabeeinstellungen"
+  },
+  "title": {
+    "How We Onboard You: CLS-Soft Setup, Data Import &amp; Go-Live": "Wie wir Sie onboarden: CLS-Soft-Einrichtung, Datenimport &amp; Go-Live"
+  },
+  "meta": {
+    "How CLS-Soft gets your organisation live: company setup, employee data import, attendance devices, a parallel pay cycle and support after go-live.": "Wie CLS-Soft Ihre Organisation live bringt: Unternehmenseinrichtung, Import von Mitarbeiterdaten, Anwesenheitsgeräte, ein paralleler Lohnlauf und Support nach dem Go-Live."
+  },
+  "jsonld": {
+    "How We Onboard You": "Wie wir Sie onboarden",
+    "How We Onboard You: CLS-Soft Setup, Data Import & Go-Live": "Wie wir Sie onboarden: CLS-Soft-Einrichtung, Datenimport & Go-Live",
+    "How CLS-Soft gets your organisation live: company setup, employee data import, attendance devices, a parallel pay cycle and support after go-live.": "Wie CLS-Soft Ihre Organisation live bringt: Unternehmenseinrichtung, Import von Mitarbeiterdaten, Anwesenheitsgeräte, ein paralleler Lohnlauf und Support nach dem Go-Live.",
+    "How long does it take to go live with CLS-Soft?": "Wie lange dauert es, mit CLS-Soft live zu gehen?",
+    "Most HR teams go live within a few weeks. Setup time depends on company size and the modules you start with. A demo is the best way to plan your timeline.": "Die meisten HR-Teams gehen innerhalb weniger Wochen live. Die Einrichtungszeit hängt von der Unternehmensgröße und den Modulen ab, mit denen Sie starten. Eine Demo ist der beste Weg, Ihren Zeitplan zu planen.",
+    "Who sets up our account?": "Wer richtet unser Konto ein?",
+    "Our implementation team, led by Muhammad Rashid, sets up your company, imports your data and checks your first payroll with you.": "Unser Implementierungsteam unter der Leitung von Muhammad Rashid richtet Ihr Unternehmen ein, importiert Ihre Daten und prüft Ihren ersten Lohnlauf gemeinsam mit Ihnen.",
+    "Can you move our data from spreadsheets or another system?": "Können Sie unsere Daten aus Tabellen oder einem anderen System übernehmen?",
+    "Yes. CLS-Soft provides standard import templates for employee records, historical leave balances and open loan ledgers, and our team imports them for you.": "Ja. CLS-Soft stellt Standard-Importvorlagen für Mitarbeiterakten, historische Urlaubssalden und offene Darlehenskonten bereit, und unser Team importiert sie für Sie.",
+    "Do we run a test payroll before going live?": "Führen wir vor dem Go-Live einen Test-Lohnlauf durch?",
+    "Yes. We run a parallel pay cycle with you, so you can compare results with your current method before go-live.": "Ja. Wir führen einen parallelen Lohnlauf mit Ihnen durch, sodass Sie die Ergebnisse vor dem Go-Live mit Ihrer aktuellen Methode vergleichen können.",
+    "Can we connect our biometric attendance devices?": "Können wir unsere biometrischen Anwesenheitsgeräte verbinden?",
+    "Yes. Attendance devices are connected during setup so attendance flows into leave and payroll.": "Ja. Anwesenheitsgeräte werden bei der Einrichtung verbunden, sodass die Anwesenheit in Urlaub und Lohn einfließt.",
+    "Where can our team learn to use CLS-Soft?": "Wo kann unser Team den Umgang mit CLS-Soft lernen?",
+    "Step-by-step guides are available in the Help Centre, and the Support Hub and WhatsApp are there when you need help after go-live.": "Schritt-für-Schritt-Anleitungen sind im Help Centre verfügbar, und der Support Hub sowie WhatsApp stehen bereit, wenn Sie nach dem Go-Live Hilfe benötigen."
+  }
+}

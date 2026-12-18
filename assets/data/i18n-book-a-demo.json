@@ -1,0 +1,68 @@
+{
+  "_note": "German for the STATIC parts of book-a-demo.html (hero, the two-step form's labels/options/consent, <title>, meta, JSON-LD). The JS-injected form strings (Step labels, Back, Continue, Request My Demo, Sending…, errors, done panel) live in assets/js/demo-form.js, which is now language-aware via document.documentElement.lang. The city <option> list is still the original Pakistani cities — a pre-existing content issue to fix separately for Germany; their option VALUES must stay unchanged so the 'Other' logic keeps working. Drafts — native German review before launch.",
+  "text": {
+    "Book a Demo of CLS-Soft HR &amp; Payroll Software Germany": "Demo von CLS-Soft HR- &amp; Lohnsoftware in Deutschland buchen",
+    "Let's talk": "Sprechen wir",
+    "Get to Know CLS-Soft.": "Lernen Sie CLS-Soft kennen.",
+    "Tell us what your team needs. We'll help you explore the tools and setup that make sense for your organization.": "Sagen Sie uns, was Ihr Team braucht. Wir helfen Ihnen, die passenden Tools und die richtige Einrichtung für Ihre Organisation zu finden.",
+    "Request Your Demo": "Ihre Demo anfordern",
+    "Step": "Schritt",
+    "of 2 ·": "von 2 ·",
+    "Your Details": "Ihre Angaben",
+    "Full Name": "Vollständiger Name",
+    "Work Email": "Geschäftliche E-Mail",
+    "Phone": "Telefon",
+    "Your Role": "Ihre Rolle",
+    "Select Your Role": "Rolle auswählen",
+    "CEO / Managing Director / Founder": "CEO / Geschäftsführer / Gründer",
+    "Business Owner / Partner / Director": "Inhaber / Partner / Direktor",
+    "CFO / Finance Director": "CFO / Finanzleiter",
+    "COO / Head of Operations": "COO / Betriebsleiter",
+    "CHRO / Head of HR / VP People": "CHRO / HR-Leiter / VP People",
+    "HR Manager / HR Business Partner": "HR-Manager / HR-Business-Partner",
+    "HR Executive / Officer": "HR-Sachbearbeiter / -Referent",
+    "Head of Payroll / Payroll Manager": "Leiter Lohnbuchhaltung / Payroll-Manager",
+    "Finance &amp; Accounts Lead": "Leiter Finanzen &amp; Buchhaltung",
+    "IT Director / Systems Lead": "IT-Leiter / Systemverantwortlicher",
+    "Consultant / External Advisor": "Berater / Externer Berater",
+    "Other Corporate Role": "Andere Unternehmensrolle",
+    "Job Seeker / Career Candidate": "Jobsuchende:r / Bewerber:in",
+    "Company": "Unternehmen",
+    "City": "Stadt",
+    "Select": "Auswählen",
+    "Other (type below)": "Andere (unten eingeben)",
+    "Number of Employees": "Anzahl der Mitarbeitenden",
+    "Fewer than 20": "Weniger als 20",
+    "Interested in": "Interesse an",
+    "Payroll": "Lohn",
+    "Attendance": "Anwesenheit",
+    "Leave": "Urlaub",
+    "HR Management": "HR-Management",
+    "Recruitment": "Recruiting",
+    "Expenses": "Spesen",
+    "Your Message": "Ihre Nachricht",
+    "CLS-Soft HR is dedicated to safeguarding your privacy and ensuring your personal information is used solely to manage your account and deliver the products and services you have requested. Occasionally, we may reach out to share updates about our products, services, or other relevant content that might interest you. If you agree to be contacted for these purposes, please indicate your preferred method of communication below.": "CLS-Soft HR legt größten Wert auf den Schutz Ihrer Privatsphäre und darauf, dass Ihre personenbezogenen Daten ausschließlich zur Verwaltung Ihres Kontos und zur Bereitstellung der von Ihnen angeforderten Produkte und Dienstleistungen verwendet werden. Gelegentlich informieren wir Sie über Neuigkeiten zu unseren Produkten, Dienstleistungen oder andere relevante Inhalte, die für Sie interessant sein könnten. Wenn Sie zu diesen Zwecken kontaktiert werden möchten, geben Sie bitte unten Ihren bevorzugten Kommunikationsweg an.",
+    "See our": "Siehe unsere",
+    "Privacy Policy": "Datenschutzerklärung",
+    "I agree to receive other communications from CLS-Soft.": "Ich stimme zu, weitere Mitteilungen von CLS-Soft zu erhalten.",
+    "Continue": "Weiter",
+    "Your information is handled in line with our": "Ihre Daten werden gemäß unserer",
+    "and used solely to arrange your product demonstration.": "verarbeitet und ausschließlich zur Vereinbarung Ihrer Produktdemonstration verwendet."
+  },
+  "attr": {
+    "Book a demo": "Demo buchen",
+    "What would you like to see in the demo?": "Was möchten Sie in der Demo sehen?"
+  },
+  "title": {
+    "Book a Demo of CLS-Soft HR &amp; Payroll Software Germany": "Demo von CLS-Soft HR- &amp; Lohnsoftware in Deutschland buchen"
+  },
+  "meta": {
+    "Book a free CLS-Soft demo and see payroll, attendance, leave and HR automation for your Germanyi business, set up around your own team and policies.": "Buchen Sie eine kostenlose CLS-Soft-Demo und erleben Sie Lohn, Anwesenheit, Urlaub und HR-Automatisierung für Ihr deutsches Unternehmen — eingerichtet nach Ihrem Team und Ihren Richtlinien."
+  },
+  "jsonld": {
+    "Book a Demo of CLS-Soft HR & Payroll Software Germany": "Demo von CLS-Soft HR- & Lohnsoftware in Deutschland buchen",
+    "Book a free CLS-Soft demo and see payroll, attendance, leave and HR automation for your Germanyi business, set up around your own team and policies.": "Buchen Sie eine kostenlose CLS-Soft-Demo und erleben Sie Lohn, Anwesenheit, Urlaub und HR-Automatisierung für Ihr deutsches Unternehmen — eingerichtet nach Ihrem Team und Ihren Richtlinien.",
+    "Home": "Startseite",
+    "Book a Demo": "Demo buchen"
+  }
+}

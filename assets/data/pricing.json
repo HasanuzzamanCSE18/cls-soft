@@ -1,0 +1,78 @@
+{
+  "currency": { "symbol": "€", "code": "EUR", "taxNote": { "en": "excluding VAT", "de": "zzgl. MwSt." } },
+  "tiers": [
+    { "id": "starter",      "name": "Starter",      "headcount": 50,  "tag": { "en": "Start strong", "de": "Stark starten" }, "support": { "en": "Email support, business hours", "de": "E-Mail-Support zu Geschäftszeiten" } },
+    { "id": "business",     "name": "Business",     "headcount": 100, "tag": { "en": "Most popular", "de": "Am beliebtesten" }, "popular": true, "support": { "en": "Priority email and chat", "de": "Priorisierter E-Mail- und Chat-Support" } },
+    { "id": "professional", "name": "Professional", "headcount": 150, "support": { "en": "Named customer success manager", "de": "Fester Customer-Success-Manager" } },
+    { "id": "enterprise",   "name": "Enterprise",   "headcount": 200, "support": { "en": "Dedicated manager and onboarding workshop", "de": "Dedizierter Manager und Onboarding-Workshop" } }
+  ],
+  "features": [
+    { "id": "attendance",  "label": { "en": "Attendance management", "de": "Anwesenheitsverwaltung" },         "group": "core" },
+    { "id": "leave",       "label": { "en": "Leave management", "de": "Urlaubsverwaltung" },              "group": "core" },
+    { "id": "ess",         "label": { "en": "Employee self-service", "de": "Mitarbeiter-Self-Service" },         "group": "core" },
+    { "id": "mobile-att",  "label": { "en": "Mobile attendance", "de": "Mobile Anwesenheit" },             "group": "core" },
+    { "id": "reports",     "label": { "en": "Reports and Excel export", "de": "Berichte und Excel-Export" },      "group": "core" },
+    { "id": "selfie",      "label": { "en": "GPS and selfie check-in", "de": "GPS- und Selfie-Check-in" },       "group": "core" },
+    { "id": "payroll",     "label": { "en": "Payroll calculation", "de": "Lohnberechnung" },           "group": "payroll" },
+    { "id": "payslips",    "label": { "en": "Payslips", "de": "Gehaltsabrechnungen" },                      "group": "payroll" },
+    { "id": "overtime",    "label": { "en": "Overtime rules in the pay run", "de": "Überstundenregeln im Lohnlauf" }, "group": "payroll" },
+    { "id": "gps",         "label": { "en": "GPS tracking on assigned work", "de": "GPS-Tracking bei zugewiesenen Aufträgen" },  "group": "field" },
+    { "id": "routes",      "label": { "en": "Route planning", "de": "Routenplanung" },                "group": "field" },
+    { "id": "tasks",       "label": { "en": "Task assignment", "de": "Aufgabenzuweisung" },               "group": "field" },
+    { "id": "geofence",    "label": { "en": "Geofencing", "de": "Geofencing" },                    "group": "field" },
+    { "id": "field-report","label": { "en": "Field reporting", "de": "Außendienstberichte" },               "group": "field" },
+    { "id": "workforce-app","label": { "en": "Mobile workforce app", "de": "Mobile Mitarbeiter-App" },         "group": "mobile" }
+  ],
+  "groups": [
+    { "id": "core",    "label": { "en": "Attendance, leave and self-service", "de": "Anwesenheit, Urlaub und Self-Service" }, "icon": "layout-grid" },
+    { "id": "payroll", "label": { "en": "Payroll", "de": "Lohn & Gehalt" },                            "icon": "wallet" },
+    { "id": "field",   "label": { "en": "Field force", "de": "Außendienst" },                        "icon": "map-pin" },
+    { "id": "mobile",  "label": { "en": "Mobile", "de": "Mobil" },                             "icon": "smartphone" }
+  ],
+  "packages": [
+    {
+      "id": "attendance-leave",
+      "nav": { "en": "Attendance & Leave", "de": "Anwesenheit & Urlaub" },
+      "short": { "en": "Att. + Leave", "de": "Anw. + Urlaub" },
+      "name": { "en": "Attendance & Leave", "de": "Anwesenheit & Urlaub" },
+      "audience": { "en": "Small offices and SMEs", "de": "Kleine Büros und KMU" },
+      "why": { "en": "One register for punches, leave and self-service — for offices that are done reconciling paper, chat and a spreadsheet at month end.", "de": "Ein Register für Stempelungen, Urlaub und Self-Service — für Büros, die am Monatsende kein Papier, keinen Chat und keine Tabelle mehr abgleichen wollen." },
+      "includes": ["attendance", "leave", "ess", "mobile-att", "reports", "selfie"],
+      "visible": ["attendance", "leave", "ess", "mobile-att"],
+      "prices": { "starter": 1800, "business": 3600, "professional": 4800, "enterprise": 5600 }
+    },
+    {
+      "id": "with-payroll",
+      "nav": { "en": "Attendance, Leave & Payroll", "de": "Anwesenheit, Urlaub & Lohn" },
+      "short": { "en": "+ Payroll", "de": "+ Lohn" },
+      "name": { "en": "Attendance, Leave & Payroll", "de": "Anwesenheit, Urlaub & Lohn" },
+      "audience": { "en": "Growing companies", "de": "Wachsende Unternehmen" },
+      "why": { "en": "Approved hours, leave and overtime flow straight into the pay run, so payslips and the bank file come from figures finance has already signed off.", "de": "Freigegebene Stunden, Urlaub und Überstunden fließen direkt in den Lohnlauf, sodass Gehaltsabrechnungen und Bankdatei auf Zahlen beruhen, die die Finanzabteilung bereits freigegeben hat." },
+      "includes": ["attendance", "leave", "ess", "mobile-att", "reports", "selfie", "payroll", "payslips", "overtime", "workforce-app"],
+      "visible": ["payroll", "payslips", "overtime", "attendance"],
+      "prices": { "starter": 2880, "business": 5760, "professional": 7680, "enterprise": 9000 }
+    },
+    {
+      "id": "full-field",
+      "nav": { "en": "Payroll & Field Force", "de": "Lohn & Außendienst" },
+      "short": { "en": "+ Pay + Field", "de": "+ Lohn + Außendienst" },
+      "name": { "en": "Attendance, Leave, Payroll & Field Force", "de": "Anwesenheit, Urlaub, Lohn & Außendienst" },
+      "audience": { "en": "Medium and large employers", "de": "Mittlere und große Arbeitgeber" },
+      "why": { "en": "Sites, shifts and vehicles on one platform: office punches, pay runs and field routes share the same employee, the same day and the same exception queue.", "de": "Standorte, Schichten und Fahrzeuge auf einer Plattform: Bürostempelungen, Lohnläufe und Außendienstrouten teilen sich denselben Mitarbeiter, denselben Tag und dieselbe Ausnahmeliste." },
+      "includes": ["attendance", "leave", "ess", "mobile-att", "reports", "selfie", "payroll", "payslips", "overtime", "gps", "routes", "tasks", "geofence", "field-report", "workforce-app"],
+      "visible": ["payroll", "gps", "routes", "tasks"],
+      "prices": { "starter": 3960, "business": 7920, "professional": 10560, "enterprise": 12360 }
+    },
+    {
+      "id": "field-force",
+      "nav": { "en": "Attendance & Field Force", "de": "Anwesenheit & Außendienst" },
+      "short": { "en": "+ Field", "de": "+ Außendienst" },
+      "name": { "en": "Attendance, Leave & Field Force", "de": "Anwesenheit, Urlaub & Außendienst" },
+      "audience": { "en": "Service, field and sales teams", "de": "Service-, Außendienst- und Vertriebsteams" },
+      "why": { "en": "For teams whose day is a route, not a desk. Leave stays visible to dispatch, and every visit closes with a geofenced punch and a field report.", "de": "Für Teams, deren Tag eine Route ist, kein Schreibtisch. Urlaub bleibt für die Disposition sichtbar, und jeder Besuch endet mit einer geofencten Stempelung und einem Außendienstbericht." },
+      "includes": ["attendance", "leave", "ess", "mobile-att", "reports", "selfie", "gps", "routes", "tasks", "geofence", "field-report", "workforce-app"],
+      "visible": ["attendance", "mobile-att", "gps", "geofence"],
+      "prices": { "starter": 2760, "business": 5520, "professional": 7360, "enterprise": 8640 }
+    }
+  ]
+}

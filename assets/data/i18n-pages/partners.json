@@ -1,0 +1,56 @@
+{
+  "_note": "DRAFT German for partners.html — needs native review. Pakistani/region content AS-IS and flagged: 1-Link (Pakistani bank-file standard); emails sales@paypeople.pk and partners@paypeople.app kept; region list (UAE, Saudi Arabia, Egypt, South Africa) kept. Brand names (SAP, QuickBooks, Oracle NetSuite, Xero, ZKTeco) kept. Shared CTAs (Book a Demo, WhatsApp Us) + breadcrumb Home from i18n-common.json. 'Breadcrumb' aria left English site-wide (pending a dedicated aria pass).",
+  "text": {
+    "CLS-Soft Partners": "CLS-Soft-Partner",
+    "Partner Program": "Partnerprogramm",
+    "Partners—CLS-Soft Cloud HR and Payroll Software in Germany": "Partner – CLS-Soft Cloud-HR- und Lohnsoftware in Deutschland",
+    "Collaborate with CLS-Soft to deliver automated HR, biometrics, and tax-compliant payroll to your client network.": "Arbeiten Sie mit CLS-Soft zusammen, um Ihrem Kundennetzwerk automatisierte HR, Biometrie und steuerkonforme Lohnabrechnung zu liefern.",
+    "Ecosystem": "Ökosystem",
+    "Partner Categories": "Partnerkategorien",
+    "Accounting &amp; ERP": "Buchhaltung &amp; ERP",
+    "SAP, QuickBooks, Oracle NetSuite and Xero.": "SAP, QuickBooks, Oracle NetSuite und Xero.",
+    "Biometric Hardware": "Biometrie-Hardware",
+    "ZKTeco attendance device integration.": "Integration von ZKTeco-Anwesenheitsgeräten.",
+    "Banking &amp; Disbursement": "Banking &amp; Auszahlung",
+    "1-Link and bank salary file formats.": "1-Link und Bank-Gehaltsdateiformate.",
+    "Join the CLS-Soft Partner Network": "Treten Sie dem CLS-Soft-Partnernetzwerk bei",
+    "For consulting firms and system integrators serving HR and finance teams.": "Für Beratungsunternehmen und Systemintegratoren, die HR- und Finanzteams betreuen.",
+    "Apply to partner": "Als Partner bewerben",
+    "Our Partners": "Unsere Partner",
+    "CLS-Soft works with implementation, reseller and technology partners across Germany, the UAE, Saudi Arabia, Egypt and South Africa to bring HR and payroll software to more organisations.": "CLS-Soft arbeitet mit Implementierungs-, Reseller- und Technologiepartnern in Deutschland, den VAE, Saudi-Arabien, Ägypten und Südafrika zusammen, um HR- und Lohnsoftware zu mehr Organisationen zu bringen.",
+    "Become a Partner": "Partner werden",
+    "Consultancies, system integrators and resellers can join the CLS-Soft partner programme. Contact sales@paypeople.pk to start a conversation.": "Beratungen, Systemintegratoren und Reseller können am CLS-Soft-Partnerprogramm teilnehmen. Kontaktieren Sie sales@paypeople.pk, um ein Gespräch zu beginnen.",
+    "Why Partner with CLS-Soft": "Warum Partner von CLS-Soft werden",
+    "Businesses across Germany and the region are moving HR and payroll from spreadsheets and desktop tools to the cloud. Partners help them make that move with local expertise, while CLS-Soft provides the product, training and technical support.": "Unternehmen in Deutschland und der Region verlagern HR und Lohnabrechnung von Tabellen und Desktop-Tools in die Cloud. Partner helfen ihnen mit lokaler Expertise bei diesem Schritt, während CLS-Soft das Produkt, Schulungen und technischen Support bereitstellt.",
+    "Who We Work With": "Mit wem wir zusammenarbeiten",
+    "We work with resellers, HR and payroll consultants, accounting firms, biometric device vendors and technology integrators. Partners introduce CLS-Soft to their clients, support implementation and build long-term relationships.": "Wir arbeiten mit Resellern, HR- und Lohnberatern, Buchhaltungsfirmen, Anbietern biometrischer Geräte und Technologieintegratoren zusammen. Partner stellen CLS-Soft ihren Kunden vor, unterstützen die Implementierung und bauen langfristige Beziehungen auf.",
+    "What Partners Receive": "Was Partner erhalten",
+    "Product training, sales and demo material, implementation guidance and a dedicated contact at CLS-Soft. To discuss a partnership, contact us and tell us about your business and the clients you serve.": "Produktschulungen, Vertriebs- und Demomaterial, Implementierungsleitfäden und einen festen Ansprechpartner bei CLS-Soft. Um eine Partnerschaft zu besprechen, kontaktieren Sie uns und erzählen Sie uns von Ihrem Unternehmen und den Kunden, die Sie betreuen.",
+    "What a Partnership Involves": "Was eine Partnerschaft umfasst",
+    "We keep partnerships practical. Most begin with a customer who needs CLS-Soft alongside another system or with local implementation support, and grow from there into a repeatable arrangement with clear responsibilities on both sides.": "Wir halten Partnerschaften praxisnah. Die meisten beginnen mit einem Kunden, der CLS-Soft neben einem anderen System oder mit lokaler Implementierungsunterstützung benötigt, und wachsen von dort zu einer wiederholbaren Zusammenarbeit mit klaren Verantwortlichkeiten auf beiden Seiten.",
+    "Types of Partners We Work With": "Partnertypen, mit denen wir arbeiten",
+    "Implementation and HR consultancy partners who configure CLS-Soft for their clients and support them locally": "Implementierungs- und HR-Beratungspartner, die CLS-Soft für ihre Kunden konfigurieren und sie lokal unterstützen",
+    "Technology partners whose attendance devices, banking or ERP systems connect with the platform": "Technologiepartner, deren Anwesenheitsgeräte, Banking- oder ERP-Systeme sich mit der Plattform verbinden",
+    "Accounting and audit firms whose clients want payroll data flowing cleanly into financial systems": "Buchhaltungs- und Prüfungsfirmen, deren Kunden Lohndaten sauber in Finanzsysteme einfließen lassen möchten",
+    "What Partners Can Rely On": "Worauf Partner sich verlassen können",
+    "Partners get access to product documentation, a named point of contact for escalations, and advance notice of releases that affect integrations. Where a project needs it, our engineers work alongside the partner&#x27;s team during rollout.": "Partner erhalten Zugang zur Produktdokumentation, einen benannten Ansprechpartner für Eskalationen und eine frühzeitige Ankündigung von Releases, die Integrationen betreffen. Wo ein Projekt es erfordert, arbeiten unsere Ingenieure während der Einführung mit dem Team des Partners zusammen.",
+    "How to Start a Conversation": "So beginnen Sie ein Gespräch",
+    "Write to us at partners@paypeople.app or through the contact page with a short note about your practice and the clients you serve. We will reply with the partnership options that fit and the next steps to get started.": "Schreiben Sie uns an partners@paypeople.app oder über die Kontaktseite mit einer kurzen Notiz zu Ihrer Praxis und den Kunden, die Sie betreuen. Wir antworten mit den passenden Partnerschaftsoptionen und den nächsten Schritten für den Start.",
+    "See CLS-Soft with Your Own Workflow.": "Erleben Sie CLS-Soft mit Ihrem eigenen Workflow.",
+    "Book a guided demo and we’ll walk through the parts that matter to your team.": "Buchen Sie eine geführte Demo und wir gehen die Teile durch, die für Ihr Team wichtig sind."
+  },
+  "attr": {
+    "Two puzzle pieces joined in a handshake, surrounded by a payroll laptop, fingerprint scanner, bank card and settings gear": "Zwei Puzzleteile, die sich im Handschlag verbinden, umgeben von einem Lohn-Laptop, Fingerabdruckscanner, einer Bankkarte und einem Einstellungszahnrad"
+  },
+  "title": {
+    "CLS-Soft Partners | CLS-Soft": "CLS-Soft-Partner | CLS-Soft"
+  },
+  "meta": {
+    "CLS-Soft works with implementation, reseller and technology partners across Germany, the UAE, Saudi Arabia, Egypt and South Africa to bring HR and…": "CLS-Soft arbeitet mit Implementierungs-, Reseller- und Technologiepartnern in Deutschland, den VAE, Saudi-Arabien, Ägypten und Südafrika zusammen, um HR und…"
+  },
+  "jsonld": {
+    "CLS-Soft Partners": "CLS-Soft-Partner",
+    "CLS-Soft Partners | CLS-Soft": "CLS-Soft-Partner | CLS-Soft",
+    "CLS-Soft works with implementation, reseller and technology partners across Germany, the UAE, Saudi Arabia, Egypt and South Africa to bring HR and payroll software to more organisations.": "CLS-Soft arbeitet mit Implementierungs-, Reseller- und Technologiepartnern in Deutschland, den VAE, Saudi-Arabien, Ägypten und Südafrika zusammen, um HR- und Lohnsoftware zu mehr Organisationen zu bringen."
+  }
+}

@@ -1,0 +1,632 @@
+{
+    "site": "https://paypeople.pk/",
+    "name": "CLS-Soft",
+    "generated": "2026-12-11",
+    "pages": [
+        {
+            "file": "360-degree-reviews.html",
+            "title": "360 Degree Feedback Software | CLS-Soft",
+            "original": null,
+            "sections": 11
+        },
+        {
+            "file": "about-us.html",
+            "title": "About CLS-Soft | HR and Payroll Software Company, Germany",
+            "original": "https://paypeople.pk/about-us",
+            "sections": 11
+        },
+        {
+            "file": "applicant-tracking-system.html",
+            "title": "Applicant Tracking System in Germany for Hiring | CLS-Soft",
+            "original": null,
+            "sections": 11
+        },
+        {
+            "file": "attendance-software.html",
+            "title": "Attendance Management System in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/attendance-software",
+            "sections": 14
+        },
+        {
+            "file": "blog-biometric-attendance-system-Germany.html",
+            "title": "Biometric Attendance System: Germany Buyer’s Guide",
+            "original": null,
+            "sections": 5
+        },
+        {
+            "file": "blog-eobi-registration-guide.html",
+            "title": "EOBI Registration in Germany: Step-by-Step Employer Guide",
+            "original": "https://paypeople.pk/blog/eobi-registration-guide",
+            "sections": 5
+        },
+        {
+            "file": "blog-gps-attendance-system-Germany.html",
+            "title": "GPS Attendance System in Germany: A Practical Guide",
+            "original": null,
+            "sections": 5
+        },
+        {
+            "file": "blog-hr-and-payroll-software-in-Germany.html",
+            "title": "HR and Payroll Software: One System for Germanyi SMEs",
+            "original": null,
+            "sections": 5
+        },
+        {
+            "file": "blog-hr-software-buying-checklist-Germany.html",
+            "title": "HR Software Buying Checklist for Germanyi Employers",
+            "original": null,
+            "sections": 5
+        },
+        {
+            "file": "blog-hr-software-vs-excel-Germany.html",
+            "title": "HR Software vs Excel: Germany Costs, Risks and Triggers",
+            "original": null,
+            "sections": 5
+        },
+        {
+            "file": "blog-hrms-for-smes-Germany.html",
+            "title": "HRMS for SMEs in Germany: Requirements by Growth Stage",
+            "original": null,
+            "sections": 5
+        },
+        {
+            "file": "blog-leave-management-system-Germany.html",
+            "title": "Leave Management System Rollout: A Germany Employer Guide",
+            "original": null,
+            "sections": 5
+        },
+        {
+            "file": "blog-payroll-software-features-Germany.html",
+            "title": "Payroll Software Features Germanyi Employers Should Test",
+            "original": null,
+            "sections": 5
+        },
+        {
+            "file": "blog-payroll-software-in-Germany-best-2026-hr-guide-paypeop.html",
+            "title": "Payroll Software Cost: A Germany SME Budgeting Guide",
+            "original": null,
+            "sections": 5
+        },
+        {
+            "file": "blog-what-is-hrms.html",
+            "title": "What Is HRMS? A Practical Guide for Germanyi Employers",
+            "original": "https://paypeople.pk/blog/what-is-hrms",
+            "sections": 5
+        },
+        {
+            "file": "blog.html",
+            "title": "HR and Payroll Blog for Germany | CLS-Soft",
+            "original": "https://paypeople.pk/blog",
+            "sections": 6
+        },
+        {
+            "file": "book-a-demo.html",
+            "title": "Book a Demo of CLS-Soft HR & Payroll Software Germany",
+            "original": "https://paypeople.pk/book-a-demo",
+            "sections": 4
+        },
+        {
+            "file": "careers.html",
+            "title": "Careers at CLS-Soft: Jobs in Lahore | CLS-Soft",
+            "original": "https://paypeople.pk/careers",
+            "sections": 10
+        },
+        {
+            "file": "compensation-planning.html",
+            "title": "Compensation Planning Software | CLS-Soft",
+            "original": null,
+            "sections": 12
+        },
+        {
+            "file": "contact-us.html",
+            "title": "Contact CLS-Soft: Sales, Support & Offices | CLS-Soft",
+            "original": "https://paypeople.pk/contact-us",
+            "sections": 9
+        },
+        {
+            "file": "continuous-feedback.html",
+            "title": "Continuous Feedback Software in Germany | CLS-Soft",
+            "original": null,
+            "sections": 11
+        },
+        {
+            "file": "customer-onboarding.html",
+            "title": "How We Onboard You: CLS-Soft Setup, Data Import & Go-Live",
+            "original": "https://paypeople.pk/customer-onboarding",
+            "sections": 10
+        },
+        {
+            "file": "customer-stories.html",
+            "title": "Customer Stories: HR & Payroll Results | CLS-Soft",
+            "original": "https://paypeople.pk/customer-stories",
+            "sections": 7
+        },
+        {
+            "file": "customers.html",
+            "title": "Customers: 850+ Organisations in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/customers",
+            "sections": 5
+        },
+        {
+            "file": "employee-documents.html",
+            "title": "HR Document Management Software in Germany | CLS-Soft",
+            "original": null,
+            "sections": 12
+        },
+        {
+            "file": "employee-onboarding.html",
+            "title": "Employee Onboarding Software Germany | CLS-Soft",
+            "original": null,
+            "sections": 13
+        },
+        {
+            "file": "employee-profiles.html",
+            "title": "Employee Profile Software in Germany | CLS-Soft",
+            "original": null,
+            "sections": 12
+        },
+        {
+            "file": "employee-self-service-portal.html",
+            "title": "Employee Self-Service Portal in Germany | CLS-Soft",
+            "original": null,
+            "sections": 11
+        },
+        {
+            "file": "expense-management.html",
+            "title": "Expense Management Software in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/expense-management",
+            "sections": 12
+        },
+        {
+            "file": "field-force-tracking.html",
+            "title": "Employee GPS Tracking for Field Teams | CLS-Soft",
+            "original": null,
+            "sections": 11
+        },
+        {
+            "file": "final-settlement.html",
+            "title": "Final Settlement Software in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/final-settlement",
+            "sections": 12
+        },
+        {
+            "file": "gdpr.html",
+            "title": "GDPR Data Protection Notice | CLS-Soft HR Software",
+            "original": "https://paypeople.pk/gdpr",
+            "sections": 3
+        },
+        {
+            "file": "goals-okrs.html",
+            "title": "KRA and Goal Setting Software | CLS-Soft",
+            "original": null,
+            "sections": 11
+        },
+        {
+            "file": "hardware-compare.html",
+            "title": "Compare Attendance & Access Control Devices | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/compare",
+            "sections": 6
+        },
+        {
+            "file": "hardware-door-access.html",
+            "title": "Door Access Control Systems in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/door-access",
+            "sections": 5
+        },
+        {
+            "file": "hardware-face-recognition.html",
+            "title": "Face Recognition Attendance Terminals in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/face-recognition",
+            "sections": 5
+        },
+        {
+            "file": "hardware-fingerprint.html",
+            "title": "Fingerprint Attendance Devices in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/fingerprint",
+            "sections": 5
+        },
+        {
+            "file": "hardware-palm-vein.html",
+            "title": "Palm Vein Recognition Terminals in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/palm-vein",
+            "sections": 5
+        },
+        {
+            "file": "hardware-q8.html",
+            "title": "Q8 QR Code Device | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/q8",
+            "sections": 7
+        },
+        {
+            "file": "hardware-qr-code.html",
+            "title": "QR Code Access Control Terminals in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/qr-code",
+            "sections": 5
+        },
+        {
+            "file": "hardware-rfid.html",
+            "title": "RFID Card Readers for Attendance and Access in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/rfid",
+            "sections": 5
+        },
+        {
+            "file": "hardware-vfs28.html",
+            "title": "VFS28 Fingerprint Device | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/vfs28",
+            "sections": 7
+        },
+        {
+            "file": "hardware-vk3qw.html",
+            "title": "VK3QW Door Access Device | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/vk3qw",
+            "sections": 7
+        },
+        {
+            "file": "hardware-vm-ai03f.html",
+            "title": "VM-AI03F Face Recognition Device | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/vm-ai03f",
+            "sections": 7
+        },
+        {
+            "file": "hardware-vm-ai06f.html",
+            "title": "VM-AI06F Face Recognition Device | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/vm-ai06f",
+            "sections": 7
+        },
+        {
+            "file": "hardware-vt-8245h.html",
+            "title": "VT-8245H Face Recognition Device | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/vt-8245h",
+            "sections": 7
+        },
+        {
+            "file": "hardware-vt-8255h.html",
+            "title": "VT-8255H Palm Vein Device | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/vt-8255h",
+            "sections": 7
+        },
+        {
+            "file": "hardware-vt-ai27f.html",
+            "title": "VT-AI27F Face Recognition Device | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/vt-ai27f",
+            "sections": 7
+        },
+        {
+            "file": "hardware-vt-ai67fw.html",
+            "title": "VT-AI67FW Face Recognition Device | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/vt-ai67fw",
+            "sections": 7
+        },
+        {
+            "file": "hardware-vt-vi18ef.html",
+            "title": "VT-VI18EF Face Recognition Device | CLS-Soft",
+            "original": "https://paypeople.pk/hardware/vt-vi18ef",
+            "sections": 7
+        },
+        {
+            "file": "hardware.html",
+            "title": "Attendance and Access Control Hardware in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/hardware",
+            "sections": 5
+        },
+        {
+            "file": "hr-analytics.html",
+            "title": "HR Analytics Software in Germany | CLS-Soft",
+            "original": null,
+            "sections": 11
+        },
+        {
+            "file": "hr-software.html",
+            "title": "HR Software in Germany for Growing Teams | CLS-Soft",
+            "original": "https://paypeople.pk/hr-software",
+            "sections": 16
+        },
+        {
+            "file": "hrms-software.html",
+            "title": "HRMS Software in Germany for HR, Time & Pay | CLS-Soft",
+            "original": "https://paypeople.pk/hrms-software",
+            "sections": 16
+        },
+        {
+            "file": "index.html",
+            "title": "CLS-Soft | HR & Payroll Software in Germany",
+            "original": "https://paypeople.pk/",
+            "sections": 11
+        },
+        {
+            "file": "integrations.html",
+            "title": "HR Software Integrations: ZKTeco, MYTM, Abhi | CLS-Soft",
+            "original": "https://paypeople.pk/integrations",
+            "sections": 14
+        },
+        {
+            "file": "learning-management.html",
+            "title": "Learning Management System Germany | CLS-Soft",
+            "original": null,
+            "sections": 11
+        },
+        {
+            "file": "leave-management.html",
+            "title": "Leave Management System in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/leave-management",
+            "sections": 14
+        },
+        {
+            "file": "mobile-app.html",
+            "title": "HRMS App for Android and iOS | CLS-Soft",
+            "original": "https://paypeople.pk/mobile-app",
+            "sections": 14
+        },
+        {
+            "file": "mobile-gps-attendance.html",
+            "title": "GPS Attendance App in Germany | CLS-Soft",
+            "original": null,
+            "sections": 11
+        },
+        {
+            "file": "offer-management.html",
+            "title": "Offer Letter Management Software | CLS-Soft",
+            "original": null,
+            "sections": 12
+        },
+        {
+            "file": "partners.html",
+            "title": "CLS-Soft Partners | CLS-Soft",
+            "original": null,
+            "sections": 5
+        },
+        {
+            "file": "payroll-compliance.html",
+            "title": "Payroll Compliance in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/payroll-compliance",
+            "sections": 13
+        },
+        {
+            "file": "payroll-software.html",
+            "title": "Payroll Software in Germany with FBR & EOBI | CLS-Soft",
+            "original": "https://paypeople.pk/payroll-software",
+            "sections": 14
+        },
+        {
+            "file": "performance-management.html",
+            "title": "Performance Management System | CLS-Soft",
+            "original": "https://paypeople.pk/performance-management",
+            "sections": 12
+        },
+        {
+            "file": "pricing.html",
+            "title": "HR Software Pricing & Plans in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/pricing",
+            "sections": 7
+        },
+        {
+            "file": "privacy-policy.html",
+            "title": "Privacy Policy | CLS-Soft HR & Payroll Software",
+            "original": "https://paypeople.pk/privacy-policy",
+            "sections": 3
+        },
+        {
+            "file": "products.html",
+            "title": "HR Software Modules and Solutions | CLS-Soft",
+            "original": "https://paypeople.pk/products",
+            "sections": 12
+        },
+        {
+            "file": "provident-fund.html",
+            "title": "Provident Fund Management Software in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/provident-fund",
+            "sections": 12
+        },
+        {
+            "file": "pulse-surveys.html",
+            "title": "Employee Pulse Survey Software in Germany | CLS-Soft",
+            "original": null,
+            "sections": 11
+        },
+        {
+            "file": "recruitment-software.html",
+            "title": "Recruitment Software in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/recruitment-software",
+            "sections": 11
+        },
+        {
+            "file": "reports-analytics.html",
+            "title": "HR and Payroll Reports Software in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/reports-analytics",
+            "sections": 12
+        },
+        {
+            "file": "salary-loans-advances.html",
+            "title": "Employee Loan & Advance Management Software | CLS-Soft",
+            "original": "https://paypeople.pk/salary-loans-advances",
+            "sections": 12
+        },
+        {
+            "file": "security-compliance.html",
+            "title": "Security & Compliance | CLS-Soft",
+            "original": "https://paypeople.pk/security-compliance",
+            "sections": 3
+        },
+        {
+            "file": "shift-management.html",
+            "title": "Shift Management Software in Germany | CLS-Soft",
+            "original": null,
+            "sections": 14
+        },
+        {
+            "file": "solutions-for-cfo-finance.html",
+            "title": "Payroll Control & Tax Compliance for CFOs | CLS-Soft",
+            "original": "https://paypeople.pk/solutions/for-cfo-finance",
+            "sections": 9
+        },
+        {
+            "file": "solutions-for-founders-ceos.html",
+            "title": "Workforce Analytics for Founders & CEOs | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "solutions-for-hr-leaders.html",
+            "title": "HR Software for HR Leaders in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/solutions/for-hr-leaders",
+            "sections": 9
+        },
+        {
+            "file": "solutions-healthcare-hospitals.html",
+            "title": "Hospital HR & Payroll Software in Germany | CLS-Soft",
+            "original": "https://paypeople.pk/solutions/healthcare-hospitals",
+            "sections": 11
+        },
+        {
+            "file": "solutions-manufacturing-textiles.html",
+            "title": "Manufacturing HR & Payroll Software Germany | CLS-Soft",
+            "original": "https://paypeople.pk/solutions/manufacturing-textiles",
+            "sections": 11
+        },
+        {
+            "file": "solutions-ngo-government.html",
+            "title": "NGO & Public Sector HR & Payroll Software | CLS-Soft",
+            "original": null,
+            "sections": 10
+        },
+        {
+            "file": "solutions-professional-financial-services.html",
+            "title": "HR & Payroll for Financial & Legal Firms | CLS-Soft",
+            "original": null,
+            "sections": 10
+        },
+        {
+            "file": "solutions-real-estate-construction.html",
+            "title": "Construction HR & Payroll Software Germany | CLS-Soft",
+            "original": null,
+            "sections": 10
+        },
+        {
+            "file": "solutions-retail-restaurants.html",
+            "title": "Retail & Restaurant HR & Payroll Software | CLS-Soft",
+            "original": "https://paypeople.pk/solutions/retail-restaurants",
+            "sections": 11
+        },
+        {
+            "file": "solutions-schools-universities.html",
+            "title": "School & University HR & Payroll Software | CLS-Soft",
+            "original": null,
+            "sections": 10
+        },
+        {
+            "file": "solutions-software-it-companies.html",
+            "title": "HR & Payroll Software for IT Companies | CLS-Soft",
+            "original": null,
+            "sections": 10
+        },
+        {
+            "file": "solutions-transport-automotive.html",
+            "title": "Logistics HR & Payroll Software in Germany | CLS-Soft",
+            "original": null,
+            "sections": 10
+        },
+        {
+            "file": "task-management.html",
+            "title": "Employee Task Management Software in Germany | CLS-Soft",
+            "original": null,
+            "sections": 11
+        },
+        {
+            "file": "team.html",
+            "title": "Leadership & Team: The People Behind CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "terms-of-service.html",
+            "title": "Terms of Service | CLS-Soft HR & Payroll Software",
+            "original": "https://paypeople.pk/terms-of-service",
+            "sections": 3
+        },
+        {
+            "file": "timesheet-software.html",
+            "title": "Timesheet Software in Germany | CLS-Soft",
+            "original": null,
+            "sections": 11
+        },
+        {
+            "file": "webapp-ecommerce.html",
+            "title": "E-Commerce Website Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "webapp-educational.html",
+            "title": "Educational Website Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "webapp-healthcare.html",
+            "title": "Healthcare and Medical Website Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "webapp-magento-adobe-ecommerce.html",
+            "title": "Magento and Adobe Commerce Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "webapp-organic-food.html",
+            "title": "Organic Food and Farm Shop Website Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "webapp-real-estate.html",
+            "title": "Real Estate Website Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "webapp-restaurant.html",
+            "title": "Restaurant Website Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "webapp-superstore.html",
+            "title": "Supermarket and Superstore Website Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "webapp-travel.html",
+            "title": "Travel and Tour Website Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "webapp-website-design.html",
+            "title": "Website Design and Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "webapp-woocommerce.html",
+            "title": "WooCommerce Store Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "webapp-wordpress.html",
+            "title": "WordPress Website Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 9
+        },
+        {
+            "file": "webapp.html",
+            "title": "Web App and Website Development in Germany | CLS-Soft",
+            "original": null,
+            "sections": 8
+        }
+    ],
+    "assets": 742
+}

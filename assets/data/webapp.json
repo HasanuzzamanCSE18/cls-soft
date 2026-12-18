@@ -1,0 +1,2336 @@
+{
+  "_note": "Content for the Web App pages. CLS-Soft’s own writing. Topics were taken from the service list at cls-soft.de; no text was copied from it. Run `node build-webapp.js` then `node sync-partials.js` after editing.",
+  "hub": {
+    "file": "webapp.html",
+    "livePath": "web-app",
+    "title": "Web App and Website Development in Germany | CLS-Soft",
+    "description": "CLS-Soft builds websites and web applications for German businesses: website design, WordPress, WooCommerce, Magento and Adobe Commerce, and sector shops from restaurants to supermarkets.",
+    "tag": "Web Design, Commerce &amp; Web Applications",
+    "h1": "Websites and Web Applications, Built by the Team That Already Runs Your HR Software",
+    "lead": "Twelve services, one engineering team, and the same habits we bring to payroll: write the data model down first, measure what we ship, and hand over documentation your own people can work from.",
+    "chips": [
+      {
+        "icon": "gauge",
+        "title": "Measured, Not Promised",
+        "text": "Performance and accessibility budgets written into the build and checked before handover"
+      },
+      {
+        "icon": "users",
+        "title": "You Own Everything",
+        "text": "Code, design files, content types and documentation are yours on the last day — no agency lock-in"
+      },
+      {
+        "icon": "map-pin",
+        "title": "Built for Germany",
+        "text": "EU hosting, GDPR-careful tracking, German legal pages and VAT handled correctly"
+      }
+    ],
+    "groupHeadings": {
+      "platform": {
+        "eyebrow": "Platforms & Design",
+        "h2": "Design and the Platforms We Build On",
+        "lead": "Start here if you know roughly what you want built but not what it should run on."
+      },
+      "industry": {
+        "eyebrow": "Industry Websites",
+        "h2": "Sector Builds, Where the Hard Part Is the Business Rules",
+        "lead": "Each of these has a problem that a general web project does not: delivery rounds, departures, term dates, picking capacity."
+      }
+    },
+    "flowEyebrow": "How We Work",
+    "flowH2": "The Same Four Stages, Whatever We Are Building",
+    "flow": [
+      {
+        "h3": "Scope and Data Model",
+        "p": "We write down what the thing has to do and what data it holds, before anyone opens a design tool. Most project failures start here."
+      },
+      {
+        "h3": "Design System First",
+        "p": "Tokens and components, then the templates that carry the most traffic, reviewed in a browser rather than as flat pictures."
+      },
+      {
+        "h3": "Build With Real Content",
+        "p": "Your actual products, courses or properties go in during the build, so the awkward cases surface while they are cheap to fix."
+      },
+      {
+        "h3": "Handover That Sticks",
+        "p": "Documentation, a recorded walkthrough and training for the people who will run it. You can take it in-house at any time."
+      }
+    ],
+    "scenarioEyebrow": "How We Quote",
+    "scenarioH2": "A Fixed Scope, a Fixed Price, and the Awkward Questions Asked Early",
+    "scenarioLead": "We would rather lose a project at the scoping call than halfway through the build.",
+    "scenarioCols": [
+      {
+        "strong": "We Scope in Writing",
+        "p": "Every deliverable named, with what is explicitly not included. Nobody discovers a gap in week six."
+      },
+      {
+        "strong": "We Recommend Against",
+        "p": "If a lighter platform or a smaller project would serve you better, we say so before you commit."
+      },
+      {
+        "strong": "We Quote Running Costs",
+        "p": "Hosting, patching and maintenance are named line items from the start, not a surprise after launch."
+      }
+    ],
+    "demoTag": "Free Scoping Call",
+    "demoH2": "Bring Us the Problem, Not the Specification",
+    "demoLead": "Tell us what has to change in your business. We will tell you whether it is a website, a shop, an application — or whether you should fix something else first.",
+    "demoBullets": [
+      "A straight recommendation on platform and scope",
+      "An audit of your current site if you have one",
+      "A realistic timeline and a fixed price",
+      "The running cost, before you commit to anything"
+    ],
+    "faq": [
+      {
+        "q": "Why does an HR software company build websites?",
+        "a": "Because it is the same engineering discipline and the same team. CLS-Soft's platform is a large web application with a design system, strict performance requirements and integrations into systems we do not control. The work we do for clients is that work, scoped smaller. If your project needs something we are genuinely not good at, we will tell you rather than take it on."
+      },
+      {
+        "q": "How do you price a project?",
+        "a": "Fixed price against a written scope for defined projects, and a day rate for open-ended work such as ongoing optimisation. The scope document names every deliverable and, just as importantly, what is not included. Changes during the build are quoted as changes rather than absorbed quietly and then argued about at the end."
+      },
+      {
+        "q": "Who owns the code and the design?",
+        "a": "You do, from handover onwards: source code, design files, content types and documentation, with no licence to buy back. We hand over the repository and the hosting credentials and will brief whoever maintains the site next, whether that is your own developer or another agency. Lock-in is a business model we would rather not have."
+      },
+      {
+        "q": "Do you work with our existing developer or agency?",
+        "a": "Often, and it tends to work well when the boundary is clear. We might build the design system while your team builds the application, or take the commerce side while they keep the marketing site. We agree in writing who owns which repository, which environments and which decisions, because that is where shared projects usually come unstuck."
+      },
+      {
+        "q": "Where will our site be hosted?",
+        "a": "In the EU by default, usually Germany, with a processing agreement in place and backups held separately from the live environment. If you already have a hosting arrangement we can deploy there, provided it meets a short list of requirements — staging environment, backups, a supported runtime version and HTTPS. We will tell you plainly if it does not."
+      },
+      {
+        "q": "What happens after launch?",
+        "a": "Whatever you choose. Some clients take the site in-house immediately, which the documentation is written to support. Others keep a maintenance plan with us: updates, backups, monitoring, security patches and a set number of hours each month for changes. Either way the site is not hostage to the arrangement."
+      }
+    ],
+    "closingH2": "Tell Us What You Need Built"
+  },
+  "services": [
+    {
+      "slug": "website-design",
+      "file": "webapp-website-design.html",
+      "livePath": "web-app/website-design",
+      "group": "platform",
+      "icon": "pencil-line",
+      "nav": "Website Design",
+      "name": "Website Design & Development",
+      "title": "Website Design and Development in Germany | CLS-Soft",
+      "description": "Custom website design and development for German businesses: accessible, fast, responsive layouts built on a design system, with CMS handover and Core Web Vitals budgets.",
+      "tag": "Design &amp; Front-End Engineering",
+      "h1": "Website Design That Reads Well on Every Screen and Loads Before Your Visitor Leaves",
+      "lead": "We design and build the pages your customers actually judge you by — the home page, the service page, the contact form — as one design system, so the tenth page you add still looks like the first.",
+      "chips": [
+        {
+          "icon": "gauge",
+          "title": "Performance Budget",
+          "text": "Largest Contentful Paint under 2.5s on a mid-range phone, enforced in the build, not promised afterwards"
+        },
+        {
+          "icon": "smartphone",
+          "title": "Mobile-First Layouts",
+          "text": "Designed at 390px, then widened — not a desktop page squeezed onto a phone"
+        },
+        {
+          "icon": "badge-check",
+          "title": "WCAG 2.2 AA",
+          "text": "Contrast, focus order, labels and keyboard paths checked on every template before handover"
+        }
+      ],
+      "matrixEyebrow": "What a Build Includes",
+      "matrixH2": "Six Things We Hand Over, Not Six Things We Promise",
+      "matrixLead": "Every engagement ships the same set of artefacts. You own all of them on the last day.",
+      "matrix": [
+        {
+          "icon": "layout-dashboard",
+          "h3": "A Design System, Not Loose Pages",
+          "config": "Colour, type scale, spacing, buttons, cards and form fields defined once as tokens, then used by every template.",
+          "impact": "A new page in month six still looks like the site you signed off."
+        },
+        {
+          "icon": "smartphone",
+          "h3": "Responsive Templates",
+          "config": "Each template drawn at 390, 768 and 1440 px, with the awkward middle widths tested rather than assumed.",
+          "impact": "No horizontal scroll bar, no text that collides on a tablet."
+        },
+        {
+          "icon": "gauge",
+          "h3": "Core Web Vitals Budget",
+          "config": "Image formats, font loading, render-blocking scripts and layout shift measured on each template against a written budget.",
+          "impact": "Pages that stay fast after the marketing team adds a hero video."
+        },
+        {
+          "icon": "search",
+          "h3": "Technical SEO Foundation",
+          "config": "One H1 per page, clean heading order, descriptive titles, canonical tags, Open Graph data, XML sitemap and schema markup.",
+          "impact": "Search engines read the structure you intended, not one they guess."
+        },
+        {
+          "icon": "badge-check",
+          "h3": "Accessibility Pass",
+          "config": "Keyboard-only walkthrough, screen-reader labels, visible focus rings and 4.5:1 text contrast on every template.",
+          "impact": "The site works for the visitors most agencies quietly exclude."
+        },
+        {
+          "icon": "file-text",
+          "h3": "Editor Handover",
+          "config": "A CMS where each content type has named fields, plus a short written guide and a recorded walkthrough for your team.",
+          "impact": "Your own staff publish the next page without calling us."
+        }
+      ],
+      "flowEyebrow": "How a Project Runs",
+      "flowH2": "From First Call to Live Site — in Four Stages",
+      "flow": [
+        {
+          "h3": "Discovery & Content Map",
+          "p": "We list every page the site needs and who it is for, then cut the ones nobody asked for. The sitemap is agreed before anything is drawn."
+        },
+        {
+          "h3": "Design System & Key Screens",
+          "p": "Tokens, components and the three templates that carry the most traffic, reviewed in the browser rather than as flat images."
+        },
+        {
+          "h3": "Build & Content Load",
+          "p": "Templates built, CMS fields wired, your real copy and images loaded. You review the site on a staging URL, not a slide."
+        },
+        {
+          "h3": "Launch & Handover",
+          "p": "Performance and accessibility checks, redirects mapped, analytics connected, then the keys, the code and the guide are yours."
+        }
+      ],
+      "scenarioEyebrow": "Where Projects Usually Go Wrong",
+      "scenarioH2": "Most Redesigns Fail Quietly, Three Months After Launch",
+      "scenarioLead": "Not because the design was bad — because nothing was written down. We plan for the months after the invoice.",
+      "scenarioCols": [
+        {
+          "strong": "At Design",
+          "p": "Decisions become tokens and components, so they survive the people who made them."
+        },
+        {
+          "strong": "At Build",
+          "p": "Templates are documented and content types named, so the CMS is obvious to a newcomer."
+        },
+        {
+          "strong": "After Launch",
+          "p": "Budgets and checks are written down, so a later change that breaks them is caught, not shipped."
+        }
+      ],
+      "stackEyebrow": "What We Build With",
+      "stackH2": "Boring Technology, Chosen so You Can Hire for It",
+      "stackLead": "No framework you will struggle to find a second developer for.",
+      "stack": [
+        {
+          "h3": "Front End",
+          "p": "Semantic HTML, modern CSS and progressive enhancement; a framework only when the page genuinely needs one.",
+          "items": [
+            "HTML5 & modern CSS",
+            "TypeScript",
+            "React / Astro where justified",
+            "No jQuery"
+          ]
+        },
+        {
+          "h3": "Content Management",
+          "p": "The editor your team will actually use, with fields named after your business, not after the theme.",
+          "items": [
+            "WordPress",
+            "Headless CMS",
+            "Static site + Git",
+            "Custom admin"
+          ]
+        },
+        {
+          "h3": "Hosting & Delivery",
+          "p": "HTTPS, HTTP/2, CDN caching, image resizing at the edge and automated backups from day one.",
+          "items": [
+            "CDN delivery",
+            "Automated backups",
+            "Staging environment",
+            "Uptime monitoring"
+          ]
+        }
+      ],
+      "demoTag": "45-Minute Working Session",
+      "demoH2": "Bring Your Current Site and We Will Show You What Is Costing You Visitors",
+      "demoLead": "Send us the URL before the call. We run it through performance, accessibility and structure checks and walk you through what we find — whether or not you hire us.",
+      "demoBullets": [
+        "A measured performance report on your real pages",
+        "The accessibility issues a keyboard user hits first",
+        "Where your heading structure confuses search engines",
+        "A scoped plan with a fixed price and timeline"
+      ],
+      "faq": [
+        {
+          "q": "How long does a website project take?",
+          "a": "A focused marketing site of eight to twelve pages usually runs six to ten weeks from kickoff to launch. The design system and the first three templates take the longest; pages after that are quick. The schedule depends far more on how fast content and approvals come back from your side than on the build itself, so we agree review dates at kickoff and hold them."
+        },
+        {
+          "q": "Do we own the design and the code?",
+          "a": "Yes. Everything we produce for you — design files, source code, content types and documentation — is yours at handover, with no licence to buy back and no agency lock-in. We hand over the repository and the hosting credentials, and we are happy to brief whoever maintains the site next, including an in-house developer or another agency."
+        },
+        {
+          "q": "Can you work with our existing brand guidelines?",
+          "a": "That is the usual case. We translate your brand — colours, typography, logo rules, tone — into a web design system, and we tell you where the print guidelines will not survive contact with a 390-pixel screen or a 4.5:1 contrast requirement. Where a rule has to bend, we propose the smallest change that keeps the brand recognisable."
+        },
+        {
+          "q": "What happens to our search rankings when we relaunch?",
+          "a": "We map every existing URL to its new address before launch and ship 301 redirects with the site, so links and rankings follow. We also keep the old titles, headings and body copy unless there is a reason to change them, and we compare the crawl of the old site with the new one before going live, so nothing drops off the map unnoticed."
+        },
+        {
+          "q": "Do you offer support after launch?",
+          "a": "Yes, as a written agreement rather than an open-ended favour. A typical plan covers CMS and plugin updates, backups, uptime monitoring, security patches and a set number of content or development hours each month. You can also take the site in-house at any point — the documentation is written so that is realistic rather than theoretical."
+        },
+        {
+          "q": "Can you redesign in stages instead of all at once?",
+          "a": "Often that is the safer route for a site that is already earning. We build the design system first, then roll it out template by template, starting with the pages that carry the most traffic or revenue. Each stage goes live on its own, so you see the benefit early and the risk of a single big-bang launch disappears."
+        }
+      ],
+      "closingH2": "See What Your Site Could Look Like",
+      "related": [
+        "wordpress",
+        "ecommerce",
+        "woocommerce"
+      ]
+    },
+    {
+      "slug": "wordpress",
+      "file": "webapp-wordpress.html",
+      "livePath": "web-app/wordpress-development",
+      "group": "platform",
+      "icon": "code-xml",
+      "nav": "WordPress",
+      "name": "WordPress Development",
+      "title": "WordPress Website Development in Germany | CLS-Soft",
+      "description": "Custom WordPress development: purpose-built themes, named content fields, a hardened and patched install, and an editor your marketing team can run without a developer.",
+      "tag": "Custom Themes, Blocks &amp; Maintenance",
+      "h1": "WordPress Built Around Your Content, Not Around a Theme You Bought",
+      "lead": "A bought theme gives you forty features and the eight you need buried among them. We build the eight, name the fields after your business, and leave an editor your marketing team can use on a Friday afternoon.",
+      "chips": [
+        {
+          "icon": "sliders-horizontal",
+          "title": "Custom Fields, Named Clearly",
+          "text": "\"Case study client\" and \"Result figure\" — not \"Text block 3\""
+        },
+        {
+          "icon": "shield-check",
+          "title": "Hardened Install",
+          "text": "Least-privilege roles, 2FA, locked file editing, automated patching and off-site backups"
+        },
+        {
+          "icon": "zap",
+          "title": "Few Plugins, All Justified",
+          "text": "Every plugin earns its place in writing; the rest is code we maintain"
+        }
+      ],
+      "matrixEyebrow": "What We Build",
+      "matrixH2": "A WordPress Your Editors Like and Your Developer Can Read",
+      "matrixLead": "Custom themes and blocks, built on WordPress's own APIs — no page-builder sprawl that nobody can untangle later.",
+      "matrix": [
+        {
+          "icon": "code-xml",
+          "h3": "Purpose-Built Themes",
+          "config": "A theme written for your content types and design system, using block templates and theme.json rather than a marketplace download.",
+          "impact": "No 4 MB of theme options you will never open."
+        },
+        {
+          "icon": "layout-dashboard",
+          "h3": "Custom Blocks & Patterns",
+          "config": "Editor blocks for the layouts you repeat — team grids, pricing tables, case-study cards — with fields that only accept valid content.",
+          "impact": "Editors build pages that cannot drift off-brand."
+        },
+        {
+          "icon": "file-text",
+          "h3": "Content Types & Taxonomies",
+          "config": "Posts, services, locations, people, case studies — each with its own fields, archive template and URL structure.",
+          "impact": "Content you can query, filter and reuse instead of copy-paste."
+        },
+        {
+          "icon": "shield-check",
+          "h3": "Security & Maintenance",
+          "config": "Hardened configuration, role review, two-factor login, automated core and plugin updates on a staging copy first, off-site backups.",
+          "impact": "Updates stop being the thing nobody dares to click."
+        },
+        {
+          "icon": "gauge",
+          "h3": "Performance Work",
+          "config": "Object and page caching, image sizes generated at upload, deferred scripts, database cleanup and a measured before-and-after.",
+          "impact": "A WordPress site that loads like a static one."
+        },
+        {
+          "icon": "refresh-cw",
+          "h3": "Migrations & Rescues",
+          "config": "Moving off a page builder, a broken multisite or a host that keeps falling over, with URL mapping and redirects planned first.",
+          "impact": "You keep the content and the rankings, lose the mess."
+        }
+      ],
+      "flowEyebrow": "How a WordPress Build Runs",
+      "flowH2": "From Content Model to a Site Your Team Runs",
+      "flow": [
+        {
+          "h3": "Content Modelling",
+          "p": "We write down every content type, its fields and where each appears. This is the step most projects skip and later regret."
+        },
+        {
+          "h3": "Theme & Block Build",
+          "p": "Templates and editor blocks built against the design system, previewed with your real content rather than placeholder text."
+        },
+        {
+          "h3": "Migration & Content Load",
+          "p": "Existing posts and pages imported, URLs mapped, media re-generated at sensible sizes, redirects written."
+        },
+        {
+          "h3": "Hardening & Handover",
+          "p": "Roles, backups, patching and monitoring configured. Your editors get a written guide and a recorded walkthrough."
+        }
+      ],
+      "scenarioEyebrow": "The Usual Starting Point",
+      "scenarioH2": "Thirty-One Plugins, Nobody Remembers Why",
+      "scenarioLead": "Most WordPress sites we are asked to take over have the same three problems. Each has a direct fix.",
+      "scenarioCols": [
+        {
+          "strong": "Plugin Sprawl",
+          "p": "We audit every plugin, replace the ones doing twenty lines of work with twenty lines of code, and keep the rest patched."
+        },
+        {
+          "strong": "Fear of Updates",
+          "p": "Updates run on a staging copy with a backup first, so clicking update stops being a gamble."
+        },
+        {
+          "strong": "Unusable Editor",
+          "p": "Fields get real names and sensible defaults, so publishing a page stops needing a developer."
+        }
+      ],
+      "stackEyebrow": "How We Work With WordPress",
+      "stackH2": "The Platform's Own Tools, Used Properly",
+      "stackLead": "WordPress is well built. Most of its bad reputation comes from how it is assembled, not from the software.",
+      "stack": [
+        {
+          "h3": "Build",
+          "p": "Block themes, theme.json, custom post types, the REST API and WP-CLI — the platform's supported paths.",
+          "items": [
+            "Block themes",
+            "Custom blocks",
+            "WP-CLI",
+            "REST / headless"
+          ]
+        },
+        {
+          "h3": "Operate",
+          "p": "Version-controlled code, a staging environment and deployments you can roll back.",
+          "items": [
+            "Git deployments",
+            "Staging site",
+            "Automated backups",
+            "Uptime monitoring"
+          ]
+        },
+        {
+          "h3": "Extend",
+          "p": "Commerce, forms, multilingual content and search, added only where the business needs them.",
+          "items": [
+            "WooCommerce",
+            "Multilingual",
+            "Form handling",
+            "Search"
+          ]
+        }
+      ],
+      "demoTag": "Free WordPress Audit",
+      "demoH2": "Send Us Your WordPress Login and We Will Tell You What Is Actually Wrong",
+      "demoLead": "A read-only account is enough. We review plugins, roles, performance, backups and update history, then walk you through the findings and what each one would cost to fix.",
+      "demoBullets": [
+        "Every plugin, what it does, and whether it earns its place",
+        "Who can log in and what they can reach",
+        "Measured load times on your real pages",
+        "Whether your backups would survive a restore"
+      ],
+      "faq": [
+        {
+          "q": "Why build a custom theme instead of buying one?",
+          "a": "A marketplace theme is built to demo well for thousands of different businesses, so it carries options, scripts and styles that none of them need in full. That weight shows up as slow pages and an editor full of settings your team has to ignore. A custom theme carries only your templates and blocks, which is usually a fraction of the code, and it is written so another developer can read it."
+        },
+        {
+          "q": "Will our editors still use the normal WordPress editor?",
+          "a": "Yes. We build on the block editor that ships with WordPress rather than a third-party page builder, and we add blocks for the layouts you repeat. Editors get the familiar interface with your components in it, and because the blocks only accept valid content, pages stay on-brand without anyone policing them."
+        },
+        {
+          "q": "Can you take over a site another agency built?",
+          "a": "Regularly. We start with an audit: plugins, theme, roles, hosting, backups, update history and performance. You get a written list of what is safe, what is risky and what is simply unnecessary, with a cost against each item. From there you decide whether to repair the existing site or rebuild the theme around the content that already works."
+        },
+        {
+          "q": "How do you handle WordPress updates?",
+          "a": "Core, theme and plugin updates run on a staging copy first, with a fresh backup taken before anything changes and a short smoke test afterwards. Security releases are applied quickly; feature releases wait for the scheduled window. If an update breaks something, the rollback is a known procedure rather than an emergency."
+        },
+        {
+          "q": "Is WordPress secure enough for a business site?",
+          "a": "WordPress itself is maintained carefully; most breaches come from abandoned plugins, shared admin accounts and installs nobody patched for a year. We reduce that surface: fewer plugins, named accounts with the least privilege that works, two-factor login, file editing disabled, and automated patching with off-site backups. The remaining risk is small and, more importantly, recoverable."
+        },
+        {
+          "q": "Can WordPress run as a headless CMS?",
+          "a": "It can, and sometimes it should — for example when the front end is an app or a static site and WordPress is only the editing interface. We use the REST API or GraphQL for that. It is worth saying plainly that headless adds moving parts, so we only recommend it when there is a concrete reason, not because it sounds modern."
+        }
+      ],
+      "closingH2": "Get a Straight Answer About Your WordPress Site",
+      "related": [
+        "woocommerce",
+        "website-design",
+        "ecommerce"
+      ]
+    },
+    {
+      "slug": "magento-adobe-ecommerce",
+      "file": "webapp-magento-adobe-ecommerce.html",
+      "livePath": "web-app/magento-adobe-ecommerce",
+      "group": "platform",
+      "icon": "layers",
+      "nav": "Magento Adobe E-Commerce",
+      "name": "Magento / Adobe Commerce Development",
+      "title": "Magento and Adobe Commerce Development in Germany | CLS-Soft",
+      "description": "Magento Open Source and Adobe Commerce builds: multi-store catalogues, B2B price lists, ERP and payment integration, upgrades and performance work for large product ranges.",
+      "tag": "Magento Open Source &amp; Adobe Commerce",
+      "h1": "Magento for Catalogues Too Large and Rules Too Specific for a Simple Shop",
+      "lead": "Thousands of SKUs, customer-specific pricing, several storefronts in several currencies, and an ERP that has to agree with all of it. That is the problem Magento was built for — and the one we build with it.",
+      "chips": [
+        {
+          "icon": "layers",
+          "title": "Multi-Store, Multi-Currency",
+          "text": "One admin, several storefronts, each with its own catalogue, prices, tax rules and language"
+        },
+        {
+          "icon": "briefcase",
+          "title": "B2B Price Lists",
+          "text": "Company accounts, negotiated pricing, quotes and purchase-order checkout"
+        },
+        {
+          "icon": "plug",
+          "title": "ERP-Connected",
+          "text": "Stock, prices, orders and invoices synced both ways on a schedule you can audit"
+        }
+      ],
+      "matrixEyebrow": "Where Magento Earns Its Complexity",
+      "matrixH2": "Six Jobs a Simpler Platform Will Make You Fight",
+      "matrixLead": "If none of these apply to you, we will say so and point you at a lighter platform instead.",
+      "matrix": [
+        {
+          "icon": "database",
+          "h3": "Large Catalogue Management",
+          "config": "Attribute sets, configurable products, bulk import pipelines and scheduled re-indexing for tens of thousands of SKUs.",
+          "impact": "Adding a product range stops being a week of data entry."
+        },
+        {
+          "icon": "hand-coins",
+          "h3": "Customer-Specific Pricing",
+          "config": "Price lists per company, tiered quantity breaks, contract pricing and tax rules that differ by customer group and country.",
+          "impact": "Your B2B terms live in the shop, not in a spreadsheet."
+        },
+        {
+          "icon": "wallet",
+          "h3": "Payments & Checkout",
+          "config": "SEPA, cards, PayPal, Klarna, invoice and purchase-order payment, with a checkout trimmed to the fields you genuinely need.",
+          "impact": "Fewer abandoned carts at the last step."
+        },
+        {
+          "icon": "plug",
+          "h3": "ERP & Warehouse Integration",
+          "config": "Two-way sync of products, stock, prices, orders, shipments and invoices, with a queue, retries and a readable error log.",
+          "impact": "One stock figure, not one per system."
+        },
+        {
+          "icon": "gauge",
+          "h3": "Performance at Scale",
+          "config": "Varnish full-page caching, Redis sessions, Elasticsearch catalogue search, image optimisation and a measured load profile.",
+          "impact": "Category pages that stay fast on a sale day."
+        },
+        {
+          "icon": "refresh-cw",
+          "h3": "Upgrades & Migrations",
+          "config": "Magento 1 and legacy platform migrations, version upgrades, and extension audits before each major release.",
+          "impact": "A shop that stays supported and patched."
+        }
+      ],
+      "flowEyebrow": "How a Magento Project Runs",
+      "flowH2": "From Catalogue Audit to a Shop That Agrees With Your ERP",
+      "flow": [
+        {
+          "h3": "Catalogue & Process Audit",
+          "p": "We map your product data, pricing rules, tax cases and order flow, and name the systems that must stay in step."
+        },
+        {
+          "h3": "Store & Data Architecture",
+          "p": "Websites, stores and views; attribute sets; customer groups and price lists; the integration contract with the ERP."
+        },
+        {
+          "h3": "Build & Integration",
+          "p": "Theme, checkout, admin workflows and the sync jobs, tested with your real catalogue rather than sample data."
+        },
+        {
+          "h3": "Load Test, Launch, Monitor",
+          "p": "Cache and index tuning under realistic traffic, redirects from the old shop, then monitoring on the queues and sync."
+        }
+      ],
+      "scenarioEyebrow": "An Honest Word First",
+      "scenarioH2": "Magento Is a Serious Platform — and Serious Platforms Cost More to Run",
+      "scenarioLead": "It is a good choice for a narrow set of problems and an expensive mistake outside them. Here is the line we draw.",
+      "scenarioCols": [
+        {
+          "strong": "Choose Magento",
+          "p": "Thousands of SKUs, B2B pricing, several storefronts, or an ERP that must stay in sync."
+        },
+        {
+          "strong": "Choose WooCommerce",
+          "p": "A few hundred products, simple pricing and a team that wants to run it themselves."
+        },
+        {
+          "strong": "Either Way",
+          "p": "We quote hosting, patching and upgrades up front, so the running cost is never a surprise."
+        }
+      ],
+      "stackEyebrow": "What a Magento Build Runs On",
+      "stackH2": "The Infrastructure Behind a Shop That Stays Up",
+      "stackLead": "Magento is only as good as what you run it on. These are not optional extras.",
+      "stack": [
+        {
+          "h3": "Platform",
+          "p": "Magento Open Source or Adobe Commerce, kept on a supported version with security patches applied on schedule.",
+          "items": [
+            "Magento Open Source",
+            "Adobe Commerce",
+            "PWA Studio",
+            "Hyvä themes"
+          ]
+        },
+        {
+          "h3": "Infrastructure",
+          "p": "The caching and search layer that makes a large catalogue usable.",
+          "items": [
+            "Varnish",
+            "Redis",
+            "Elasticsearch / OpenSearch",
+            "CDN"
+          ]
+        },
+        {
+          "h3": "Connected Systems",
+          "p": "The shop is one node in your order flow, not an island.",
+          "items": [
+            "ERP sync",
+            "Payment providers",
+            "Shipping & labels",
+            "Accounting export"
+          ]
+        }
+      ],
+      "demoTag": "Platform Fit Review",
+      "demoH2": "Before You Commit to Magento, Let Us Check Whether You Need It",
+      "demoLead": "Send us your catalogue size, your pricing rules and the systems that must stay in sync. We will tell you plainly whether Magento is the right tool — and what it will cost to run if it is.",
+      "demoBullets": [
+        "A straight recommendation on platform fit",
+        "Where your ERP and shop will disagree, and how we prevent it",
+        "A realistic hosting and maintenance budget",
+        "A migration plan if you are moving from another shop"
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between Magento Open Source and Adobe Commerce?",
+          "a": "Magento Open Source is free to licence and carries the full catalogue, checkout and extension system. Adobe Commerce adds the licensed layer on top: B2B company accounts and quoting, advanced merchandising rules, customer segmentation, staged content releases and vendor support. If your requirement list is mostly B2B workflow and merchandising automation, Adobe Commerce can be cheaper than building the same things twice."
+        },
+        {
+          "q": "How much does it cost to run a Magento shop?",
+          "a": "More than a WordPress site and less than most people fear. Budget for application hosting with Varnish, Redis and a search service, a staging environment, security patches several times a year, and a version upgrade roughly annually. We quote these as named line items at the start of the project, because the surprise is what damages projects, not the number itself."
+        },
+        {
+          "q": "Can you migrate our Magento 1 shop?",
+          "a": "Yes, and it is a rebuild rather than a switch — Magento 2 is a different application. We migrate customers, orders, products and URLs, then rebuild the theme and any custom functionality against the current platform. Extensions are audited first: many Magento 1 extensions have a direct replacement, some have become core features, and a few need writing."
+        },
+        {
+          "q": "Will Magento work with our ERP?",
+          "a": "In almost every case. We define an integration contract first — which system owns each field, how often data moves, what happens when a message fails — and then build the sync with a queue, retries and a readable log. Most problems in shop-to-ERP integration are disagreements about ownership of data rather than technical limits, so we settle those on paper before writing code."
+        },
+        {
+          "q": "How long does a Magento build take?",
+          "a": "A straightforward B2C shop on a standard theme typically runs three to four months. A multi-store B2B build with ERP integration and migrated data is usually five to eight. The variables that move the schedule most are catalogue data quality and how quickly decisions come back on pricing and tax rules, so we front-load both."
+        },
+        {
+          "q": "Do you support the shop after launch?",
+          "a": "Yes. A commerce platform needs ongoing attention: security patches, version upgrades, extension compatibility, performance as the catalogue grows and monitoring on the integration queues. We offer that as a written retainer with response times, and the documentation is complete enough that you can move it in-house or elsewhere whenever you choose."
+        }
+      ],
+      "closingH2": "Find Out Whether Magento Is Right for Your Catalogue",
+      "related": [
+        "ecommerce",
+        "woocommerce",
+        "superstore"
+      ]
+    },
+    {
+      "slug": "ecommerce",
+      "file": "webapp-ecommerce.html",
+      "livePath": "web-app/ecommerce-website-development",
+      "group": "platform",
+      "icon": "tags",
+      "nav": "E-Commerce Development",
+      "name": "E-Commerce Website Development",
+      "title": "E-Commerce Website Development in Germany | CLS-Soft",
+      "description": "Online shops built around catalogue, checkout and fulfilment: platform selection, payment and shipping integration, GDPR-compliant tracking and a checkout measured on completion rate.",
+      "tag": "Catalogue, Checkout &amp; Fulfilment",
+      "h1": "An Online Shop Is a Supply Chain With a Web Page Attached",
+      "lead": "The storefront is the easy part. Stock that tells the truth, a checkout people finish, tax that is right in every country you ship to, and orders that reach your warehouse — that is the build.",
+      "chips": [
+        {
+          "icon": "wallet",
+          "title": "Checkout Measured, Not Styled",
+          "text": "Completion rate tracked step by step, then the step that loses people gets fixed"
+        },
+        {
+          "icon": "truck",
+          "title": "Shipping & Returns Wired In",
+          "text": "Live rates, label printing, tracking mails and a returns flow customers can start themselves"
+        },
+        {
+          "icon": "scale",
+          "title": "EU VAT & OSS Ready",
+          "text": "Destination-based VAT, B2B reverse charge and One-Stop-Shop reporting handled in the shop"
+        }
+      ],
+      "matrixEyebrow": "What a Shop Build Covers",
+      "matrixH2": "Six Systems That Have to Agree With Each Other",
+      "matrixLead": "A shop that looks good and sells badly usually has one of these six wrong.",
+      "matrix": [
+        {
+          "icon": "database",
+          "h3": "Product Data Model",
+          "config": "Variants, bundles, attributes, units of measure and the import route from however your product data arrives today.",
+          "impact": "A catalogue you can filter, search and extend."
+        },
+        {
+          "icon": "wallet",
+          "h3": "Checkout & Payments",
+          "config": "A short checkout with guest buying, SEPA, cards, PayPal, Klarna and invoice, plus strong customer authentication done correctly.",
+          "impact": "Fewer people lost between cart and confirmation."
+        },
+        {
+          "icon": "package",
+          "h3": "Stock & Fulfilment",
+          "config": "Live stock levels, reservations at checkout, backorder rules, pick lists and a connection to your warehouse or 3PL.",
+          "impact": "You stop selling what you cannot ship."
+        },
+        {
+          "icon": "scale",
+          "h3": "Tax, Invoices & Compliance",
+          "config": "Destination VAT, reverse charge, OSS reporting, lawful invoice layouts, and the imprint, withdrawal and shipping-cost pages German law expects.",
+          "impact": "Clean books and no avoidable warning letters."
+        },
+        {
+          "icon": "search",
+          "h3": "Search & Merchandising",
+          "config": "Typo-tolerant search, faceted filters, synonyms, and rules that push the right products into the right slots.",
+          "impact": "Visitors find the product instead of leaving."
+        },
+        {
+          "icon": "chart-column",
+          "h3": "Analytics & Tracking",
+          "config": "Consent-first analytics, server-side events where it helps, and funnel reporting that names the step losing money.",
+          "impact": "Decisions from numbers, not from opinions."
+        }
+      ],
+      "flowEyebrow": "How a Shop Project Runs",
+      "flowH2": "From Product Data to First Order — in Four Stages",
+      "flow": [
+        {
+          "h3": "Catalogue & Platform Fit",
+          "p": "We look at your products, pricing, tax cases and order volume, then recommend the lightest platform that covers them."
+        },
+        {
+          "h3": "Checkout & Integration Design",
+          "p": "The checkout steps, payment methods, shipping rules and the data contract with your stock and accounting systems."
+        },
+        {
+          "h3": "Build & Test Orders",
+          "p": "Storefront and admin built, then real test orders pushed end to end: payment, invoice, stock, label, tracking mail, refund."
+        },
+        {
+          "h3": "Launch & Optimise",
+          "p": "Go live, then watch the funnel. The first optimisation round is scheduled before launch, not improvised after it."
+        }
+      ],
+      "scenarioEyebrow": "Where the Money Leaks",
+      "scenarioH2": "Three Places a Shop Loses Orders It Already Won",
+      "scenarioLead": "Traffic is expensive. Most shops can earn more from the visitors they already have.",
+      "scenarioCols": [
+        {
+          "strong": "At the Product Page",
+          "p": "Missing sizes, unclear delivery dates and no stock signal. We put the answer next to the buy button."
+        },
+        {
+          "strong": "At the Checkout",
+          "p": "Forced accounts, surprise shipping costs and too many fields. We cut the steps and show costs early."
+        },
+        {
+          "strong": "After the Order",
+          "p": "Silence. Confirmation, dispatch and tracking mails that actually arrive keep support requests down."
+        }
+      ],
+      "stackEyebrow": "Platforms We Build On",
+      "stackH2": "We Pick the Platform for the Catalogue, Not for the Invoice",
+      "stackLead": "There is no single right answer. These are the three we use and when each one wins.",
+      "stack": [
+        {
+          "h3": "WooCommerce",
+          "p": "Up to a few thousand products, straightforward pricing, a team that wants to run the shop themselves.",
+          "items": [
+            "WordPress-native",
+            "Lowest running cost",
+            "Large plugin market",
+            "Easy content marketing"
+          ]
+        },
+        {
+          "h3": "Magento / Adobe Commerce",
+          "p": "Large catalogues, B2B price lists, several storefronts, heavy ERP integration.",
+          "items": [
+            "Multi-store",
+            "B2B pricing",
+            "Advanced rules",
+            "Enterprise scale"
+          ]
+        },
+        {
+          "h3": "Headless & Custom",
+          "p": "When the shop is part of a larger product and the storefront needs to be an application.",
+          "items": [
+            "API-first",
+            "Custom checkout",
+            "App + web",
+            "Any front end"
+          ]
+        }
+      ],
+      "demoTag": "Shop Funnel Review",
+      "demoH2": "We Will Walk Your Checkout Like a Customer and Tell You Where They Quit",
+      "demoLead": "Give us a live shop URL. We run a real purchase on a phone and a laptop, measure every step, and send you the list of what loses orders — ranked by how much it costs you.",
+      "demoBullets": [
+        "A step-by-step checkout walkthrough with timings",
+        "Mobile issues that desktop testing never finds",
+        "Missing trust, delivery and cost signals",
+        "A prioritised fix list with effort against each item"
+      ],
+      "faq": [
+        {
+          "q": "Which e-commerce platform should we choose?",
+          "a": "It follows from the catalogue and the pricing rules, not from preference. A few hundred products with simple pricing fit WooCommerce, which is cheaper to run and easier for your own team. Thousands of SKUs, customer-specific price lists or several storefronts point to Magento or Adobe Commerce. We give that recommendation in writing, including the case against the option we suggest."
+        },
+        {
+          "q": "Can you connect the shop to our ERP or accounting system?",
+          "a": "Yes, and we treat it as a first-class part of the build rather than an afterthought. We agree which system owns each field, how often data moves, and what happens to a failed message, then build the sync with a queue, retries and a log a human can read. Products, stock, prices, orders, invoices and credit notes are the usual set."
+        },
+        {
+          "q": "How do you handle EU VAT and OSS?",
+          "a": "The shop determines VAT by delivery destination and customer type, applies reverse charge for valid B2B VAT numbers, and records what it needs for One-Stop-Shop reporting. Invoices are generated with the legally required fields. We build the mechanism and test it against your cases; your tax adviser confirms the rates and the filings, which is their call rather than ours."
+        },
+        {
+          "q": "What about GDPR and cookie consent?",
+          "a": "Analytics and marketing scripts only load after consent, and the default state of the banner is no. We keep what we can server-side so that basic reporting survives a declined banner, document which data each integration receives, and keep the consent record. The imprint, privacy policy, withdrawal instructions and shipping-cost pages are part of the launch checklist."
+        },
+        {
+          "q": "Can you migrate our existing shop without losing rankings?",
+          "a": "Yes. Before launch we export every indexed URL, map each to its new address and ship 301 redirects with the site. Product and category text is carried over unless you want it rewritten. We crawl the old and new sites and compare them, so a missing page shows up in a report rather than in your traffic graph three weeks later."
+        },
+        {
+          "q": "Do you help after launch, or just build?",
+          "a": "Both, and they are priced separately so you can choose. Post-launch work usually means watching the funnel, running checkout and product-page experiments, adding payment or shipping methods as you expand, and keeping the platform patched. The shop is documented well enough that your own team or another agency could take it over."
+        }
+      ],
+      "closingH2": "Let Us Look at Your Shop's Numbers",
+      "related": [
+        "woocommerce",
+        "magento-adobe-ecommerce",
+        "superstore"
+      ]
+    },
+    {
+      "slug": "woocommerce",
+      "file": "webapp-woocommerce.html",
+      "livePath": "web-app/woocommerce-store-development",
+      "group": "platform",
+      "icon": "shopping-cart",
+      "nav": "WooCommerce Store",
+      "name": "WooCommerce Store Development",
+      "title": "WooCommerce Store Development in Germany | CLS-Soft",
+      "description": "WooCommerce shops built on WordPress: custom product types, a trimmed checkout, German legal pages, payment and shipping integration, and a store your own team can run.",
+      "tag": "WordPress Commerce",
+      "h1": "WooCommerce, Built Lean — Because Every Plugin You Add Is a Page You Slow Down",
+      "lead": "WooCommerce is the right answer for most shops under a few thousand products. It goes wrong when twenty plugins each add their own scripts to every page. We build the shop with code where code is cheaper.",
+      "chips": [
+        {
+          "icon": "zap",
+          "title": "Plugin Diet",
+          "text": "Typically under ten plugins, each one justified in writing and kept patched"
+        },
+        {
+          "icon": "scale",
+          "title": "German Legal Essentials",
+          "text": "Imprint, withdrawal form, shipping costs, basic price display and VAT handled properly"
+        },
+        {
+          "icon": "users",
+          "title": "Run It Yourself",
+          "text": "Products, prices, stock, vouchers and content all editable by your own team"
+        }
+      ],
+      "matrixEyebrow": "What We Build Into a Woo Store",
+      "matrixH2": "Six Pieces That Decide Whether a Woo Shop Is Fast or Painful",
+      "matrixLead": "The same platform can be a pleasure or a liability. It comes down to these.",
+      "matrix": [
+        {
+          "icon": "tags",
+          "h3": "Product Types That Fit",
+          "config": "Variations, bundles, subscriptions, deposits or made-to-order, modelled against how you really sell rather than how Woo ships by default.",
+          "impact": "Customers pick the product without guessing."
+        },
+        {
+          "icon": "wallet",
+          "h3": "Trimmed Checkout",
+          "config": "The block checkout with fields you actually need, guest purchase, SEPA, cards, PayPal, Klarna and invoice for known customers.",
+          "impact": "Fewer drop-offs at the last screen."
+        },
+        {
+          "icon": "truck",
+          "h3": "Shipping & Labels",
+          "config": "Live rates or weight-based rules, free-shipping thresholds, DHL and DPD label printing, tracking links in dispatch mails.",
+          "impact": "Order to parcel without retyping an address."
+        },
+        {
+          "icon": "gauge",
+          "h3": "Speed Work",
+          "config": "Page and object caching, scripts loaded only where used, images generated at upload, a lean theme and a measured before-and-after.",
+          "impact": "Category pages that load in about a second."
+        },
+        {
+          "icon": "scale",
+          "h3": "Legal Compliance",
+          "config": "Imprint, cancellation policy and model withdrawal form, shipping-cost and delivery-time notices, basic price display, VAT and lawful invoices.",
+          "impact": "The parts that attract warning letters, closed."
+        },
+        {
+          "icon": "refresh-cw",
+          "h3": "Store Rescue",
+          "config": "Taking over a slow, broken or abandoned Woo store: plugin audit, theme rebuild, data cleanup and a patching routine.",
+          "impact": "Keep the orders, lose the technical debt."
+        }
+      ],
+      "flowEyebrow": "How a Woo Store Is Built",
+      "flowH2": "From Product List to First Real Order",
+      "flow": [
+        {
+          "h3": "Products & Rules",
+          "p": "We model your products, variants, shipping rules, tax cases and discounts, and decide what is code and what is a plugin."
+        },
+        {
+          "h3": "Theme & Checkout",
+          "p": "A lean theme on your design system, plus the checkout trimmed to the fields the order genuinely needs."
+        },
+        {
+          "h3": "Payments, Shipping, Test Orders",
+          "p": "Providers connected in test mode, then end-to-end orders: pay, invoice, stock, label, tracking mail, refund."
+        },
+        {
+          "h3": "Launch & Train",
+          "p": "Go live with backups, monitoring and patching in place, then a session with the people who will run it daily."
+        }
+      ],
+      "scenarioEyebrow": "The Honest Comparison",
+      "scenarioH2": "WooCommerce Is Not a Cheap Magento — It Is a Different Trade",
+      "scenarioLead": "It wins on cost and control and loses on very large catalogues. That is worth knowing before you start.",
+      "scenarioCols": [
+        {
+          "strong": "Where Woo Wins",
+          "p": "Content and commerce in one place, low running cost, and a team that can manage it without a developer."
+        },
+        {
+          "strong": "Where It Strains",
+          "p": "Tens of thousands of SKUs, complex B2B price lists or several storefronts with different catalogues."
+        },
+        {
+          "strong": "What We Do",
+          "p": "Tell you which side you are on before the quote, not after the second phase of the project."
+        }
+      ],
+      "stackEyebrow": "What Goes Into the Build",
+      "stackH2": "A Short, Deliberate List",
+      "stackLead": "Everything here is in the shop because something in your business needs it.",
+      "stack": [
+        {
+          "h3": "Commerce",
+          "p": "WooCommerce core, block checkout, and the product types your catalogue actually uses.",
+          "items": [
+            "WooCommerce core",
+            "Block checkout",
+            "Subscriptions",
+            "Bundles & variations"
+          ]
+        },
+        {
+          "h3": "Payments & Shipping",
+          "p": "German and EU providers, connected and tested with real transactions before launch.",
+          "items": [
+            "SEPA & cards",
+            "PayPal / Klarna",
+            "DHL & DPD labels",
+            "Invoice payment"
+          ]
+        },
+        {
+          "h3": "Operations",
+          "p": "The unglamorous layer that keeps a shop trading.",
+          "items": [
+            "Caching",
+            "Off-site backups",
+            "Staging site",
+            "Order monitoring"
+          ]
+        }
+      ],
+      "demoTag": "WooCommerce Health Check",
+      "demoH2": "We Will Buy Something From Your Shop and Send You the Receipt — and the Report",
+      "demoLead": "A real test order tells us more than any audit tool. We measure the speed, walk the checkout, read the mails you send, and report what a customer experiences.",
+      "demoBullets": [
+        "Measured load times on your busiest pages",
+        "Every plugin, and whether it earns its weight",
+        "The checkout walked on a phone, step by step",
+        "What your confirmation and dispatch mails look like"
+      ],
+      "faq": [
+        {
+          "q": "Is WooCommerce good enough for a serious shop?",
+          "a": "For most shops under roughly a few thousand products, yes, and it is running real businesses at that scale every day. Its weak points are predictable: it slows down when overloaded with plugins, and very large catalogues or complex B2B pricing push it harder than it likes. Both are reasons to plan the build carefully rather than reasons to avoid the platform."
+        },
+        {
+          "q": "How many plugins will our store need?",
+          "a": "Usually fewer than ten. Payments, shipping, backups and SEO are worth a maintained plugin; small behaviours such as a field tweak or a conditional shipping rule are usually twenty lines of code that cost nothing to run. We list every plugin with a one-line reason, and if something cannot be justified it does not ship."
+        },
+        {
+          "q": "Can our team manage the shop without a developer?",
+          "a": "That is the intention. Products, variants, prices, stock, vouchers, shipping zones, content pages and email texts are all editable in the admin, and the handover includes a written guide and a recorded walkthrough. Developer time is then for new features rather than for daily operation."
+        },
+        {
+          "q": "What about German e-commerce law?",
+          "a": "We build in the pieces that are routinely missed: imprint, cancellation policy with the model withdrawal form, clear shipping costs and delivery times before checkout, basic price display where it applies, correct VAT handling and lawful invoices. We implement the mechanism and give you the checklist; your lawyer confirms the wording, which is their job and not ours."
+        },
+        {
+          "q": "Can you make our existing WooCommerce store faster?",
+          "a": "Usually, and often substantially. The typical causes are a heavy theme, a page builder on every template, plugins loading scripts site-wide and unoptimised images. We measure first, give you a ranked list with expected gains, and then do the work. Quick wins often arrive in days; a theme rebuild is a project."
+        },
+        {
+          "q": "Do you handle updates and backups?",
+          "a": "Yes, as a maintenance plan. Core, plugin and theme updates run on a staging copy with a fresh backup first, security patches go out quickly, and backups are kept off-site and periodically test-restored — an untested backup is only a hope. Monitoring watches uptime and failed orders so problems surface before customers report them."
+        }
+      ],
+      "closingH2": "Get Your WooCommerce Store Checked",
+      "related": [
+        "ecommerce",
+        "wordpress",
+        "organic-food"
+      ]
+    },
+    {
+      "slug": "educational",
+      "file": "webapp-educational.html",
+      "livePath": "web-app/educational-website-development",
+      "group": "industry",
+      "icon": "graduation-cap",
+      "nav": "Educational Websites",
+      "name": "Educational Website Development",
+      "title": "Educational Website Development in Germany | CLS-Soft",
+      "description": "Websites for schools, academies and universities: course catalogues, online applications, parent and student portals, multilingual content and accessible, mobile-first design.",
+      "tag": "Schools, Academies &amp; Universities",
+      "h1": "An Education Website Has Three Audiences and Usually Serves Only One",
+      "lead": "A prospective student wants the course and the cost. A current student wants the timetable. A parent wants the term dates and the fee deadline. We build the site so each one finds their answer without reading the others'.",
+      "chips": [
+        {
+          "icon": "book-open",
+          "title": "Course Catalogue",
+          "text": "Structured programme data with fees, duration, entry requirements and intake dates — filterable, not a PDF"
+        },
+        {
+          "icon": "clipboard-check",
+          "title": "Online Applications",
+          "text": "Multi-step forms with document upload, saved progress and a status page applicants can check"
+        },
+        {
+          "icon": "badge-check",
+          "title": "Accessible by Default",
+          "text": "WCAG 2.2 AA, the standard public-sector education sites are held to"
+        }
+      ],
+      "matrixEyebrow": "What an Education Site Needs",
+      "matrixH2": "Six Features That Cut the Phone Calls to Your Office",
+      "matrixLead": "Every one of these replaces a question your administration staff answer dozens of times a week.",
+      "matrix": [
+        {
+          "icon": "book-open",
+          "h3": "Structured Programmes",
+          "config": "Each course as a record — level, duration, fees, language, entry requirements, modules, intake dates and the person to contact.",
+          "impact": "Visitors compare courses instead of hunting PDFs."
+        },
+        {
+          "icon": "clipboard-check",
+          "h3": "Application Workflow",
+          "config": "A staged form with document upload, resumable progress, confirmation mail and an application status page.",
+          "impact": "Fewer incomplete applications and fewer chasing calls."
+        },
+        {
+          "icon": "calendar-check",
+          "h3": "Calendar & Announcements",
+          "config": "Term dates, holidays, exam periods, open days and closures, published once and shown wherever they are relevant.",
+          "impact": "One source of dates instead of four."
+        },
+        {
+          "icon": "users",
+          "h3": "Student & Parent Area",
+          "config": "A protected area for timetables, results, circulars, fee notices and downloads, with roles for staff, students and guardians.",
+          "impact": "Routine documents stop arriving by mail."
+        },
+        {
+          "icon": "map-pin",
+          "h3": "Faculty & Campus Pages",
+          "config": "Staff profiles with subjects and contact routes, campus and facility pages, maps and directions for open days.",
+          "impact": "The institution feels like a place, not a brochure."
+        },
+        {
+          "icon": "file-text",
+          "h3": "Multilingual Content",
+          "config": "German and English as equals, with per-language URLs, hreflang and a translation workflow your staff can run.",
+          "impact": "International applicants read the same site, properly."
+        }
+      ],
+      "flowEyebrow": "How We Build for Institutions",
+      "flowH2": "From Prospectus to a Site Your Office Can Run",
+      "flow": [
+        {
+          "h3": "Audience & Content Audit",
+          "p": "We separate what applicants, students and parents each need, then map the pages to those journeys instead of to your org chart."
+        },
+        {
+          "h3": "Programme Data Model",
+          "p": "Courses, modules, fees, intakes and staff become structured records, so a fee change updates everywhere at once."
+        },
+        {
+          "h3": "Build, Forms & Portal",
+          "p": "Templates, application workflow and protected areas built, with real course data loaded and test applications run end to end."
+        },
+        {
+          "h3": "Training & Term Handover",
+          "p": "Office staff learn to publish courses, dates and notices. Handover is timed to land before an intake, not during one."
+        }
+      ],
+      "scenarioEyebrow": "Admission Season",
+      "scenarioH2": "The Site Is Judged in Six Weeks of the Year",
+      "scenarioLead": "Traffic triples during admissions and every weakness shows at once. We build for that week, not for an average Tuesday.",
+      "scenarioCols": [
+        {
+          "strong": "Before Intake",
+          "p": "Course pages, deadlines and fees reviewed and published; the application form load-tested."
+        },
+        {
+          "strong": "During Intake",
+          "p": "Status pages and automatic confirmations absorb the questions that would otherwise reach the office phone."
+        },
+        {
+          "strong": "After Intake",
+          "p": "Applicant data exported cleanly to whatever system enrols them, without retyping."
+        }
+      ],
+      "stackEyebrow": "Built for Public-Sector Requirements",
+      "stackH2": "The Parts That Procurement Will Ask About",
+      "stackLead": "Education buyers ask harder questions than most. These are the usual ones, answered in advance.",
+      "stack": [
+        {
+          "h3": "Accessibility",
+          "p": "WCAG 2.2 AA as a build requirement with a written accessibility statement at launch.",
+          "items": [
+            "Keyboard navigation",
+            "Screen-reader labels",
+            "Contrast checks",
+            "Accessibility statement"
+          ]
+        },
+        {
+          "h3": "Data Protection",
+          "p": "Applicant and student data handled under GDPR with documented retention.",
+          "items": [
+            "EU hosting",
+            "Consent-first analytics",
+            "Role-based access",
+            "Retention rules"
+          ]
+        },
+        {
+          "h3": "Integration",
+          "p": "The website is the front door; your administration system stays the record.",
+          "items": [
+            "Student system export",
+            "Payment providers",
+            "Mail & newsletters",
+            "Single sign-on"
+          ]
+        }
+      ],
+      "demoTag": "Admissions Journey Review",
+      "demoH2": "We Will Apply to Your Institution and Show You Where We Got Stuck",
+      "demoLead": "We walk your site as a prospective student on a phone: find the course, find the fee, find the deadline, start the application. Then we show you the recording and the dead ends.",
+      "demoBullets": [
+        "How long it takes to find a course fee",
+        "Where the application form loses people",
+        "What a screen-reader user hears on your key pages",
+        "The questions your office answers that the site could"
+      ],
+      "faq": [
+        {
+          "q": "Can applicants upload certificates and documents?",
+          "a": "Yes. The application form accepts documents with type and size validation, stores them against the application record, and lets an applicant return later to finish a partly completed form. Staff see a single view per applicant with the attachments, and you can export the whole set to whatever system handles enrolment rather than re-keying it."
+        },
+        {
+          "q": "Do you build student and parent portals?",
+          "a": "We build protected areas for the documents and information that otherwise go out by post or email — timetables, results, circulars, fee notices, forms. Where you already run a full student information system, the sensible design is a portal that signs in against it rather than a second place where student data lives. We will say which of the two fits your case."
+        },
+        {
+          "q": "How do you handle German and English versions?",
+          "a": "Both languages are treated as first-class: separate URLs per language, correct hreflang markup, a language switcher that keeps the visitor on the same page, and an editing workflow where a translation is a linked record rather than a copied page. Staff can see at a glance which pages are missing a translation."
+        },
+        {
+          "q": "Is accessibility really required for our school?",
+          "a": "For public bodies in Germany it is a legal requirement, and for private institutions it is still the right call — a meaningful share of your visitors use the site with a keyboard, a screen reader, or simply a phone in bright sunlight. We build to WCAG 2.2 AA and provide the accessibility statement that goes with it."
+        },
+        {
+          "q": "Can our office staff publish courses and notices themselves?",
+          "a": "Yes, and that is the point of modelling courses as structured records. Adding an intake date, changing a fee or posting a term notice is a form with named fields, not an exercise in page layout. Training is part of handover, and the guide is written for the person who will actually do it, not for a developer."
+        },
+        {
+          "q": "How quickly can the site be ready before an intake?",
+          "a": "A focused institutional site usually takes eight to twelve weeks. The deciding factor is course content: if programme data, fees and intake dates are already collected, the build moves quickly. We plan backwards from your admission date and, if the schedule is tight, launch the course and application sections first and follow with the rest."
+        }
+      ],
+      "closingH2": "Make Your Admissions Site Easier to Use",
+      "related": [
+        "website-design",
+        "wordpress",
+        "healthcare"
+      ]
+    },
+    {
+      "slug": "restaurant",
+      "file": "webapp-restaurant.html",
+      "livePath": "web-app/restaurant-website-development",
+      "group": "industry",
+      "icon": "utensils-crossed",
+      "nav": "Restaurant Websites",
+      "name": "Restaurant Website Development",
+      "title": "Restaurant Website Development in Germany | CLS-Soft",
+      "description": "Websites for restaurants and cafes: a menu that reads well on a phone, direct table reservations, commission-free online ordering, opening hours and local search visibility.",
+      "tag": "Menus, Reservations &amp; Online Orders",
+      "h1": "Most People Open Your Restaurant Website Standing on the Street, Deciding Where to Eat",
+      "lead": "They want three things in under ten seconds: are you open, what do you serve, can I book a table. Everything else on the page is in the way.",
+      "chips": [
+        {
+          "icon": "clock",
+          "title": "Open or Closed, Instantly",
+          "text": "Live opening status, kitchen hours and holiday closures stated at the top of the page"
+        },
+        {
+          "icon": "calendar-check",
+          "title": "Direct Reservations",
+          "text": "Table booking on your own site, with confirmation and reminder messages"
+        },
+        {
+          "icon": "percent",
+          "title": "Commission-Free Orders",
+          "text": "Takeaway and delivery ordering you own, instead of paying a platform 30% per order"
+        }
+      ],
+      "matrixEyebrow": "What a Restaurant Site Needs",
+      "matrixH2": "Six Things That Turn a Visitor Into a Booking",
+      "matrixLead": "Everything here exists to answer a question a hungry person has right now.",
+      "matrix": [
+        {
+          "icon": "utensils-crossed",
+          "h3": "A Menu, Not a PDF",
+          "config": "Dishes as real content with prices, photos, allergens and dietary labels, grouped by course and readable on a phone without pinching.",
+          "impact": "Visitors read the menu instead of downloading it."
+        },
+        {
+          "icon": "calendar-check",
+          "h3": "Table Reservations",
+          "config": "Covers by time slot, party size limits, special-request notes, confirmation and reminder messages, plus a blocked-dates calendar.",
+          "impact": "Bookings arrive while your phone line is busy."
+        },
+        {
+          "icon": "shopping-cart",
+          "h3": "Online Ordering",
+          "config": "Pickup and delivery with time slots, delivery zones by postcode, item options and extras, and card or cash-on-delivery payment.",
+          "impact": "Order revenue without the platform commission."
+        },
+        {
+          "icon": "map-pin",
+          "h3": "Local Search Presence",
+          "config": "Local business schema, consistent name, address and phone, opening hours markup and a Google Business Profile that matches the site.",
+          "impact": "You appear when someone searches nearby."
+        },
+        {
+          "icon": "image",
+          "h3": "Food Photography, Done Right",
+          "config": "Image sizes generated for each layout, lazy loading below the fold and modern formats, so a photo-heavy page still loads fast.",
+          "impact": "Appetising pages that do not stall on mobile data."
+        },
+        {
+          "icon": "megaphone",
+          "h3": "Events & Specials",
+          "config": "Daily specials, seasonal menus, private dining and event pages your own staff publish in minutes from a phone.",
+          "impact": "Today's special is on the site today."
+        }
+      ],
+      "flowEyebrow": "How We Build It",
+      "flowH2": "From Menu Card to Live Bookings",
+      "flow": [
+        {
+          "h3": "Menu & Service Model",
+          "p": "We capture your menu structure, service times, delivery zones and booking rules — including the ones that only exist in your head."
+        },
+        {
+          "h3": "Design Around the Photos",
+          "p": "Layouts built for real food photography and the mobile screen, since that is where almost all of your traffic will be."
+        },
+        {
+          "h3": "Bookings & Ordering",
+          "p": "Reservation and ordering flows wired up, with test bookings and test orders run through to the kitchen printer or tablet."
+        },
+        {
+          "h3": "Local Search & Handover",
+          "p": "Business profile, hours and schema aligned, then a short session so your team can change a price in under a minute."
+        }
+      ],
+      "scenarioEyebrow": "The Commission Question",
+      "scenarioH2": "A Delivery Platform Takes a Third of Every Order It Sends You",
+      "scenarioLead": "Platforms bring new customers; that is worth paying for. Repeat customers who already know you are a different calculation.",
+      "scenarioCols": [
+        {
+          "strong": "Keep the Platform",
+          "p": "For discovery. New customers finding you for the first time are what the commission buys."
+        },
+        {
+          "strong": "Own the Repeat Order",
+          "p": "Direct ordering on your site costs you payment fees, not a third of the ticket."
+        },
+        {
+          "strong": "Make the Switch Easy",
+          "p": "Your ordering page has to be faster than the app, or nobody will change. That is the design brief."
+        }
+      ],
+      "stackEyebrow": "What It Connects To",
+      "stackH2": "The Systems Behind the Dining Room",
+      "stackLead": "The website should fit your service, not force you to change it.",
+      "stack": [
+        {
+          "h3": "Front of House",
+          "p": "Reservations and orders reaching the people who act on them.",
+          "items": [
+            "Reservation system",
+            "Kitchen tablet / printer",
+            "SMS & email alerts",
+            "Waitlist"
+          ]
+        },
+        {
+          "h3": "Payments",
+          "p": "Cards and local methods for deposits and prepaid orders.",
+          "items": [
+            "Card payments",
+            "PayPal",
+            "Cash on delivery",
+            "Deposit for large parties"
+          ]
+        },
+        {
+          "h3": "Visibility",
+          "p": "Being found by someone standing two streets away.",
+          "items": [
+            "Local business schema",
+            "Google Business Profile",
+            "Review display",
+            "Multilingual menu"
+          ]
+        }
+      ],
+      "demoTag": "Phone-First Review",
+      "demoH2": "We Will Try to Book a Table on Your Site From a Phone — and Time It",
+      "demoLead": "We open your site on mobile data the way a customer on the street would, and we count the seconds to the menu, the opening hours and the booking confirmation.",
+      "demoBullets": [
+        "Seconds to the menu on a real phone",
+        "Whether a visitor can tell if you are open right now",
+        "How many taps a table booking takes",
+        "What your restaurant looks like in local search"
+      ],
+      "faq": [
+        {
+          "q": "Can we update the menu ourselves?",
+          "a": "Yes, and that is the main thing we train your team on. Dishes, prices, allergens and availability are editable records, so changing a price or marking a dish as sold out takes a few seconds from a phone. There is no need to send a PDF to a developer, which is the usual reason restaurant menus end up out of date."
+        },
+        {
+          "q": "Do we need an online ordering system?",
+          "a": "Only if takeaway or delivery is a real part of your business. If it is, owning the ordering page is usually worth it quickly — you pay payment fees instead of platform commission on every repeat order. If you are a dine-in restaurant, we would rather spend the budget on the menu, the photos and the booking flow."
+        },
+        {
+          "q": "Will the reservation system work with the one we already use?",
+          "a": "In most cases, yes — we can embed or connect common reservation providers so bookings land where your staff already look. Where you have no system, we can build a straightforward booking flow with covers per time slot and confirmation messages. We will tell you honestly when keeping your existing provider is the better option."
+        },
+        {
+          "q": "How do we show allergens and dietary information?",
+          "a": "Each dish carries allergen and dietary fields, shown as clear labels on the menu and filterable, so a guest can see vegan or gluten-free options without reading everything. The data is structured, which also means it can be printed consistently. What appears is what you enter, so the accuracy stays under your control."
+        },
+        {
+          "q": "Can the site be in German and English?",
+          "a": "Yes, and for a restaurant in a city centre it usually pays for itself. Both languages get their own URLs and the menu items are translated as linked records rather than duplicated pages, so a price change updates both at once. Visitors land on the language their browser requests and can switch without losing their place."
+        },
+        {
+          "q": "How much does a restaurant website cost to run?",
+          "a": "Far less than most owners expect: hosting, a domain and a maintenance plan, typically a small monthly figure. Online ordering adds payment processing fees per transaction. We quote the running cost before the build starts, because a site you cannot afford to maintain goes stale within a year and then works against you."
+        }
+      ],
+      "closingH2": "Fill More Tables From Your Own Website",
+      "related": [
+        "superstore",
+        "organic-food",
+        "website-design"
+      ]
+    },
+    {
+      "slug": "healthcare",
+      "file": "webapp-healthcare.html",
+      "livePath": "web-app/healthcare-website-development",
+      "group": "industry",
+      "icon": "heart-pulse",
+      "nav": "Healthcare Websites",
+      "name": "Healthcare Website Development",
+      "title": "Healthcare and Medical Website Development in Germany | CLS-Soft",
+      "description": "Websites for clinics, practices and hospitals: online appointment requests, department and specialist directories, accessible layouts and GDPR-careful handling of patient data.",
+      "tag": "Practices, Clinics &amp; Hospitals",
+      "h1": "A Patient on Your Website Is Usually Worried, in a Hurry, or Both",
+      "lead": "They need the opening hours, the right department, and a way to get an appointment without waiting on hold. A healthcare site earns its budget by being calm, clear and quick — not by looking clinical.",
+      "chips": [
+        {
+          "icon": "calendar-check",
+          "title": "Appointment Requests",
+          "text": "Online requests routed by department, with confirmation and reminders"
+        },
+        {
+          "icon": "lock-keyhole",
+          "title": "Careful With Patient Data",
+          "text": "Health data treated as special-category: EU hosting, encryption, minimal collection, documented retention"
+        },
+        {
+          "icon": "badge-check",
+          "title": "Accessible to Everyone",
+          "text": "WCAG 2.2 AA, large text support and clear language — your visitors are not all young and healthy"
+        }
+      ],
+      "matrixEyebrow": "What a Medical Site Needs",
+      "matrixH2": "Six Features That Reduce the Load on Your Front Desk",
+      "matrixLead": "Each one answers a question your reception currently answers by phone, many times a day.",
+      "matrix": [
+        {
+          "icon": "calendar-check",
+          "h3": "Appointment Requests",
+          "config": "A request form per department or specialist, with insurance type, reason and preferred times, routed to the right inbox and confirmed automatically.",
+          "impact": "Fewer calls at the busiest hour of the morning."
+        },
+        {
+          "icon": "users",
+          "h3": "Specialist Directory",
+          "config": "Each doctor or therapist with qualifications, specialisms, languages spoken, consultation times and a direct contact route.",
+          "impact": "Patients reach the right person first time."
+        },
+        {
+          "icon": "layout-dashboard",
+          "h3": "Department & Service Pages",
+          "config": "Treatments and services explained in plain language, with what to bring, what it costs and what happens on the day.",
+          "impact": "Prepared patients and shorter appointments."
+        },
+        {
+          "icon": "clock",
+          "h3": "Hours & Emergency Guidance",
+          "config": "Opening times, holiday closures, on-call arrangements and when to call the emergency number instead of your practice.",
+          "impact": "Patients are redirected correctly out of hours."
+        },
+        {
+          "icon": "file-text",
+          "h3": "Forms & Downloads",
+          "config": "Registration, consent and referral forms as accessible downloads or fillable forms, in German and other languages your patients speak.",
+          "impact": "Paperwork arrives finished rather than at the desk."
+        },
+        {
+          "icon": "map-pin",
+          "h3": "Arrival & Access",
+          "config": "Directions, parking, public transport, step-free access and floor guidance for large sites, with maps that work on a phone.",
+          "impact": "Fewer late arrivals and missed appointments."
+        }
+      ],
+      "flowEyebrow": "How We Build for Clinics",
+      "flowH2": "From Practice Information to a Site That Takes Pressure Off Reception",
+      "flow": [
+        {
+          "h3": "Patient Journey Mapping",
+          "p": "We list what patients phone about most. That list becomes the site structure, not the departmental hierarchy."
+        },
+        {
+          "h3": "Content in Plain Language",
+          "p": "Treatment descriptions written to be understood by the patient receiving them, reviewed by your clinical staff."
+        },
+        {
+          "h3": "Forms & Routing",
+          "p": "Appointment and contact forms built, routed to the right team inbox, with data minimised and retention written down."
+        },
+        {
+          "h3": "Accessibility & Launch",
+          "p": "Keyboard and screen-reader testing, contrast and text-size checks, then launch with an accessibility statement."
+        }
+      ],
+      "scenarioEyebrow": "A Word About Patient Data",
+      "scenarioH2": "Health Data Is Special-Category Data, and the Website Is Where It Leaks",
+      "scenarioLead": "Most healthcare sites we audit collect more than they need and keep it longer than they should. Our default is the opposite.",
+      "scenarioCols": [
+        {
+          "strong": "Collect Less",
+          "p": "An appointment request needs a name, a contact route and a preferred time — not a symptom description."
+        },
+        {
+          "strong": "Keep It Briefly",
+          "p": "Form submissions move into your practice system and are deleted from the website on a written schedule."
+        },
+        {
+          "strong": "Share With Nobody",
+          "p": "No third-party tracking on pages where patients describe a condition. That is a line we do not cross."
+        }
+      ],
+      "stackEyebrow": "Built for Medical Requirements",
+      "stackH2": "The Questions Your Data Protection Officer Will Ask",
+      "stackLead": "Answered in the build rather than in a meeting six weeks after launch.",
+      "stack": [
+        {
+          "h3": "Hosting & Security",
+          "p": "German or EU data centres, encryption in transit and at rest, and a processing agreement in place.",
+          "items": [
+            "EU / German hosting",
+            "TLS everywhere",
+            "Encrypted storage",
+            "Processing agreement"
+          ]
+        },
+        {
+          "h3": "Privacy by Design",
+          "p": "The least data that makes the service work, with a written retention period for each field.",
+          "items": [
+            "Data minimisation",
+            "Consent-first analytics",
+            "Role-based access",
+            "Retention schedule"
+          ]
+        },
+        {
+          "h3": "Accessibility",
+          "p": "Built for older patients, poor eyesight and shaky hands, not for a design award.",
+          "items": [
+            "WCAG 2.2 AA",
+            "Large text support",
+            "High contrast",
+            "Plain language"
+          ]
+        }
+      ],
+      "demoTag": "Patient Experience Review",
+      "demoH2": "We Will Try to Book an Appointment at Your Practice and Report What Happened",
+      "demoLead": "We walk your site as a patient would: find the department, find the hours, request an appointment. Then we check what data you collect on the way and where it ends up.",
+      "demoBullets": [
+        "How long it takes to find your opening hours",
+        "Whether the appointment route is obvious on a phone",
+        "What third-party scripts are loading on patient pages",
+        "What a screen-reader user hears on your key pages"
+      ],
+      "faq": [
+        {
+          "q": "Can patients book appointments directly online?",
+          "a": "There are two levels. A request form is simple and works everywhere: the patient proposes times, your staff confirm. Live booking against your practice calendar is better for patients but needs an integration with your practice management system and firmer rules about which slots may be booked unsupervised. We will recommend one based on how your reception actually works."
+        },
+        {
+          "q": "How do you handle patient data on the website?",
+          "a": "By collecting as little as possible. Forms ask for a name, a contact route and the information needed to route the request, and explicitly not for medical detail. Submissions are encrypted, sent to a named inbox, and deleted from the website on a written schedule once they have been transferred into your own systems. Everything is documented for your data protection officer."
+        },
+        {
+          "q": "Can we use Google Analytics on a healthcare site?",
+          "a": "You can, with consent, but we would keep it off pages where a visitor reveals a condition — a page about a specific treatment, or an appointment form. The combination of a health page and an identifier is exactly what special-category rules exist for. We usually suggest privacy-friendly analytics instead, which gives you the traffic picture without that risk."
+        },
+        {
+          "q": "Do you write the medical content?",
+          "a": "We write the structure and the plain-language draft; your clinicians review and approve anything medical. That split works best: we know how to make a treatment page readable and findable, and you are responsible for whether it is correct. Nothing clinical goes live without a named person on your side signing it off."
+        },
+        {
+          "q": "Is the site accessible for elderly patients?",
+          "a": "That is a design requirement rather than an afterthought. Generous text sizes that survive browser zoom, strong contrast, large tap targets, simple forms with clear error messages, and no interaction that depends on hover or fine pointing. We test with a keyboard and a screen reader before launch and provide an accessibility statement."
+        },
+        {
+          "q": "Can the site serve several languages?",
+          "a": "Yes, and in healthcare it matters more than in most sectors. German plus English is the common pairing, and practices in diverse areas often add Turkish, Russian or Arabic. Each language has its own URLs and proper markup, and we prioritise the pages that carry practical information — hours, arrival, forms and what to bring — over the marketing text."
+        }
+      ],
+      "closingH2": "Make Your Practice Easier to Reach",
+      "related": [
+        "educational",
+        "website-design",
+        "wordpress"
+      ]
+    },
+    {
+      "slug": "travel",
+      "file": "webapp-travel.html",
+      "livePath": "web-app/travel-website-development",
+      "group": "industry",
+      "icon": "compass",
+      "nav": "Travel Websites",
+      "name": "Travel Website Development",
+      "title": "Travel and Tour Website Development in Germany | CLS-Soft",
+      "description": "Websites for tour operators, travel agencies and hotels: searchable trips, seasonal pricing, availability and booking flows, deposits, itineraries and multilingual content.",
+      "tag": "Tours, Bookings &amp; Itineraries",
+      "h1": "People Research a Trip for Weeks and Book It in Four Minutes",
+      "lead": "Your website has to survive both: the slow browsing on a sofa over several evenings, and the sudden decision on a phone. Same content, two completely different jobs.",
+      "chips": [
+        {
+          "icon": "search",
+          "title": "Search That Matches Intent",
+          "text": "Filter by date, duration, region, price and trip type — not an alphabetical list"
+        },
+        {
+          "icon": "calendar-check",
+          "title": "Departures & Availability",
+          "text": "Real dates with seats remaining, seasonal pricing and a clear cut-off"
+        },
+        {
+          "icon": "wallet",
+          "title": "Deposit or Full Payment",
+          "text": "Take a deposit now and the balance later, with automatic reminders"
+        }
+      ],
+      "matrixEyebrow": "What a Travel Site Needs",
+      "matrixH2": "Six Features Between an Inspired Visitor and a Paid Booking",
+      "matrixLead": "Travel buyers compare harder than almost any other audience. These are the gaps they fall through.",
+      "matrix": [
+        {
+          "icon": "search",
+          "h3": "Trip Search & Filters",
+          "config": "Structured trips with region, duration, month, difficulty, price band and theme, filterable without reloading the page.",
+          "impact": "Visitors narrow a long catalogue in seconds."
+        },
+        {
+          "icon": "calendar-check",
+          "h3": "Departures & Capacity",
+          "config": "Dated departures with places remaining, seasonal pricing, group size limits and booking cut-offs managed by your own staff.",
+          "impact": "No bookings for a trip that is already full."
+        },
+        {
+          "icon": "map",
+          "h3": "Day-by-Day Itineraries",
+          "config": "Each day with route, accommodation, meals included, travel time and highlights, plus a downloadable version to share.",
+          "impact": "The question your sales team answers most, answered."
+        },
+        {
+          "icon": "wallet",
+          "h3": "Booking & Deposits",
+          "config": "Passenger details, room and extras selection, deposit payment with a scheduled balance, and a booking reference the traveller can check.",
+          "impact": "Commitment captured while the enthusiasm lasts."
+        },
+        {
+          "icon": "image",
+          "h3": "Galleries That Load Fast",
+          "config": "Large photography served in modern formats at the right size per device, with lazy loading and a lightweight viewer.",
+          "impact": "Inspiring pages that still open on hotel wifi."
+        },
+        {
+          "icon": "star",
+          "h3": "Reviews & Trust Signals",
+          "config": "Traveller reviews per trip, operator credentials, insolvency protection and cancellation terms shown before the payment step.",
+          "impact": "Fewer carts abandoned out of doubt."
+        }
+      ],
+      "flowEyebrow": "How a Travel Build Runs",
+      "flowH2": "From Trip Catalogue to Confirmed Departures",
+      "flow": [
+        {
+          "h3": "Product & Season Modelling",
+          "p": "Trips, departures, seasons, prices, supplements and capacity written down as a data model rather than a brochure layout."
+        },
+        {
+          "h3": "Search & Journey Design",
+          "p": "The browse, compare and decide path designed for both the sofa and the phone, since the same person uses both."
+        },
+        {
+          "h3": "Booking Flow & Payments",
+          "p": "Passenger forms, extras, deposit and balance scheduling, confirmation documents and your internal booking notifications."
+        },
+        {
+          "h3": "Content Load & Launch",
+          "p": "Itineraries, photography and departure dates loaded, then test bookings end to end before the season opens."
+        }
+      ],
+      "scenarioEyebrow": "The Long Decision",
+      "scenarioH2": "A Traveller Visits Your Site Five Times Before Booking",
+      "scenarioLead": "Each visit has a different question. A site that answers only the first one loses the booking at visit three.",
+      "scenarioCols": [
+        {
+          "strong": "Visit One",
+          "p": "Inspiration. Big photography, clear regions and a sense of what kind of trip this is."
+        },
+        {
+          "strong": "Visit Three",
+          "p": "Detail. Day-by-day itinerary, what is included, difficulty, group size, what it really costs."
+        },
+        {
+          "strong": "Visit Five",
+          "p": "Reassurance. Dates with availability, cancellation terms, reviews, and a booking flow that takes four minutes."
+        }
+      ],
+      "stackEyebrow": "What It Connects To",
+      "stackH2": "The Systems Behind a Booking",
+      "stackLead": "The website is where the traveller decides; these systems are where the trip is actually run.",
+      "stack": [
+        {
+          "h3": "Booking & Payments",
+          "p": "Taking money safely and on the schedule your cash flow needs.",
+          "items": [
+            "Deposit + balance",
+            "Card & SEPA",
+            "PayPal / Klarna",
+            "Refund handling"
+          ]
+        },
+        {
+          "h3": "Operations",
+          "p": "Bookings reaching the people who confirm hotels and guides.",
+          "items": [
+            "Booking notifications",
+            "Passenger manifests",
+            "CRM export",
+            "Document generation"
+          ]
+        },
+        {
+          "h3": "Reach",
+          "p": "Being found and understood by travellers in more than one country.",
+          "items": [
+            "Multilingual content",
+            "Multi-currency display",
+            "Trip schema markup",
+            "Newsletter integration"
+          ]
+        }
+      ],
+      "demoTag": "Booking Path Review",
+      "demoH2": "We Will Book One of Your Trips and Show You Where We Hesitated",
+      "demoLead": "We go through your site as a traveller: find a trip, check the dates, read the itinerary, reach the payment page. Every pause and every unanswered question goes in the report.",
+      "demoBullets": [
+        "Where your trip search makes people work too hard",
+        "Questions the itinerary page leaves open",
+        "How many steps and fields the booking takes",
+        "What is missing before someone will enter a card"
+      ],
+      "faq": [
+        {
+          "q": "Can the site handle seasonal pricing and departures?",
+          "a": "Yes — that is the core of the data model rather than a plugin bolted on. Each trip carries dated departures with their own price, capacity, supplements and booking cut-off, and your staff manage them from the admin. Sold-out departures stop accepting bookings automatically, and past dates drop off the page without anyone remembering to remove them."
+        },
+        {
+          "q": "Do you integrate with booking or channel systems?",
+          "a": "Where you already use a reservation system, a channel manager or a CRM, we connect to it so the website does not become a second source of truth. Where you do not, we can build the booking flow directly with deposits, balances and manifests. The decision usually comes down to whether your operations team already lives in another tool."
+        },
+        {
+          "q": "Can we take a deposit instead of the full price?",
+          "a": "Yes, and for longer trips it is usually the right choice. The booking takes a deposit immediately, schedules the balance for a date you set, and sends reminders automatically. The traveller sees the full schedule before paying, which prevents the most common complaint, and your staff see which balances are due this week."
+        },
+        {
+          "q": "How do you handle multiple languages and currencies?",
+          "a": "Each language gets its own URLs and proper markup, with trips and itineraries translated as linked records so a price or date change updates everywhere. Currency is normally a display conversion with charging in a single settlement currency — genuine multi-currency charging adds reconciliation work that most operators do not need."
+        },
+        {
+          "q": "What about cancellation terms and traveller protection?",
+          "a": "We make them visible before the payment step rather than buried in a linked PDF, because unclear terms are a common reason bookings are abandoned. Your operator credentials and insolvency protection are shown where they reassure. The wording itself comes from you or your legal adviser; we make sure it is read."
+        },
+        {
+          "q": "How long does a travel website take to build?",
+          "a": "A tour operator site with search, itineraries and a booking flow typically runs ten to fourteen weeks. Trip content is the slow part, not the software — itineraries, inclusions and photography take longer to gather than anyone expects. We plan backwards from your season opening and launch with your strongest trips first if time is tight."
+        }
+      ],
+      "closingH2": "Turn Browsing Into Booked Departures",
+      "related": [
+        "restaurant",
+        "real-estate",
+        "website-design"
+      ]
+    },
+    {
+      "slug": "real-estate",
+      "file": "webapp-real-estate.html",
+      "livePath": "web-app/real-estate-website-development",
+      "group": "industry",
+      "icon": "building-2",
+      "nav": "Real Estate Websites",
+      "name": "Real Estate Website Development",
+      "title": "Real Estate Website Development in Germany | CLS-Soft",
+      "description": "Websites for estate agents and developers: searchable property listings, portal and CRM import, viewing requests, energy certificate fields and agent-ready exposé downloads.",
+      "tag": "Listings, Enquiries &amp; Agent Tools",
+      "h1": "An Estate Agency Site Lives or Dies on One Thing: How Fresh the Listings Are",
+      "lead": "A property that sold three weeks ago is still on the site, and the enquiry form sends mail nobody reads. We build the listing pipeline first and the design around it.",
+      "chips": [
+        {
+          "icon": "refresh-cw",
+          "title": "Listings Stay Current",
+          "text": "Imported from your CRM or portal feed on a schedule, with sold properties archived automatically"
+        },
+        {
+          "icon": "search",
+          "title": "Search People Actually Use",
+          "text": "Filter by area, price, rooms, size and type, with a map view and saved searches"
+        },
+        {
+          "icon": "file-text",
+          "title": "Exposé on Request",
+          "text": "Full details and documents released after a form, so you know who is interested"
+        }
+      ],
+      "matrixEyebrow": "What an Agency Site Needs",
+      "matrixH2": "Six Features That Produce Qualified Enquiries",
+      "matrixLead": "The goal is not traffic. It is a named person who wants to view a specific property this week.",
+      "matrix": [
+        {
+          "icon": "layout-dashboard",
+          "h3": "Structured Listings",
+          "config": "Each property with price, size, rooms, year built, condition, heating type, energy certificate values and running costs as real fields.",
+          "impact": "Filterable, comparable, and legally complete."
+        },
+        {
+          "icon": "search",
+          "h3": "Search & Map View",
+          "config": "Area, price band, rooms, size and type filters with a map, saved searches and email alerts when something matching appears.",
+          "impact": "Buyers return without you paying for them again."
+        },
+        {
+          "icon": "plug",
+          "h3": "CRM & Portal Import",
+          "config": "An automated feed from your property software or portal account, with field mapping, image sync and scheduled updates.",
+          "impact": "You publish once, not three times."
+        },
+        {
+          "icon": "clipboard-check",
+          "h3": "Viewing & Exposé Requests",
+          "config": "Enquiry forms per property that capture financing status and timeline, routed to the responsible agent with the property reference attached.",
+          "impact": "Agents call people who are ready to move."
+        },
+        {
+          "icon": "users",
+          "h3": "Agent Profiles & Areas",
+          "config": "Each agent with their districts, specialisms, languages, current listings and a direct contact route.",
+          "impact": "Enquiries reach the right agent first time."
+        },
+        {
+          "icon": "image",
+          "h3": "Galleries, Floor Plans & Tours",
+          "config": "High-resolution galleries, floor plans, virtual tours and video embedded so they load quickly on a phone.",
+          "impact": "Fewer wasted viewings of unsuitable homes."
+        }
+      ],
+      "flowEyebrow": "How We Build for Agencies",
+      "flowH2": "From Property Feed to Qualified Enquiries",
+      "flow": [
+        {
+          "h3": "Data Source & Field Mapping",
+          "p": "We start at the source — your CRM, portal feed or spreadsheet — and map every field the listing pages will need."
+        },
+        {
+          "h3": "Search, Map & Listing Design",
+          "p": "The search, the result card and the property page designed together, because that is one continuous journey for a buyer."
+        },
+        {
+          "h3": "Enquiry Routing & Exposé",
+          "p": "Forms per property, agent routing, document release rules and the notifications your team will actually act on."
+        },
+        {
+          "h3": "Import, Test, Launch",
+          "p": "The real feed runs, images sync, sold properties archive correctly, then launch with monitoring on the import job."
+        }
+      ],
+      "scenarioEyebrow": "The Portal Question",
+      "scenarioH2": "Your Own Site Should Not Compete With the Portals — It Should Convert What They Send You",
+      "scenarioLead": "Buyers find properties on portals. They judge the agency on your site before they call.",
+      "scenarioCols": [
+        {
+          "strong": "Portals Bring Reach",
+          "p": "That is what you pay them for, and your site will not replace it."
+        },
+        {
+          "strong": "Your Site Builds Trust",
+          "p": "Sellers checking whether to list with you look at your site, your team and your sold properties."
+        },
+        {
+          "strong": "Saved Searches Keep Them",
+          "p": "A buyer with an email alert on your site comes back to you, not to the portal."
+        }
+      ],
+      "stackEyebrow": "What It Connects To",
+      "stackH2": "The Systems an Agency Already Runs",
+      "stackLead": "The website should read from what you have rather than adding another place to type.",
+      "stack": [
+        {
+          "h3": "Property Data",
+          "p": "Automated import so the website is never the stale copy.",
+          "items": [
+            "OpenImmo import",
+            "CRM sync",
+            "Portal feeds",
+            "Image pipeline"
+          ]
+        },
+        {
+          "h3": "Enquiries",
+          "p": "Leads with context, delivered where your agents work.",
+          "items": [
+            "Per-property forms",
+            "Agent routing",
+            "CRM lead push",
+            "Email alerts"
+          ]
+        },
+        {
+          "h3": "Compliance & Trust",
+          "p": "The details German property marketing is required to show.",
+          "items": [
+            "Energy certificate fields",
+            "Commission disclosure",
+            "Imprint & privacy",
+            "Cookie consent"
+          ]
+        }
+      ],
+      "demoTag": "Listing Quality Review",
+      "demoH2": "We Will Search Your Site for a Flat and Tell You Where the Search Gives Up",
+      "demoLead": "We look for a realistic property on your site the way a buyer would, check how current the listings are, and submit an enquiry to see what your agents receive.",
+      "demoBullets": [
+        "Whether sold properties are still listed",
+        "How well the search handles a normal buyer's criteria",
+        "What information a property page is missing",
+        "What an enquiry looks like when it reaches your team"
+      ],
+      "faq": [
+        {
+          "q": "Can listings come from our property software automatically?",
+          "a": "Yes, and it is the first thing we set up. Most German property systems export OpenImmo or offer an API, and we map each field to the website — including images, documents and the energy certificate values. The import runs on a schedule, archives properties that disappear from the feed, and logs anything it could not map so nothing fails silently."
+        },
+        {
+          "q": "Do we need to show energy certificate information?",
+          "a": "For most residential marketing in Germany, yes, and the required values have to appear in the advertisement itself. We build those as dedicated fields — certificate type, energy value, class, heating type and year of construction — so they are populated as part of publishing a property rather than remembered by whoever writes the text."
+        },
+        {
+          "q": "Can buyers save searches and get alerts?",
+          "a": "Yes, and it is one of the highest-value features for an agency. A buyer sets their criteria once and receives an email when a matching property appears, which brings them back to your site rather than to a portal. It also tells you exactly what demand exists in which area, which is useful when you are pitching to a seller."
+        },
+        {
+          "q": "Should the full exposé be public or behind a form?",
+          "a": "Usually the headline information is public and the full documents are released after a short form. That gives search engines something to index and gives your agents a named contact with a financing status. If you make everything public you get more traffic and fewer leads; we will set it up either way, but that is the trade."
+        },
+        {
+          "q": "Can each agent manage their own listings?",
+          "a": "Yes. Roles let an agent edit their properties and see their enquiries without touching anyone else's, while an administrator sees everything. Where listings come from an automated feed, the admin is mostly for the content around them — area guides, team pages, and the properties you handle outside the system."
+        },
+        {
+          "q": "How long does a real estate website take?",
+          "a": "Typically eight to twelve weeks, and the import is the variable. A clean OpenImmo feed is quick; a CRM with inconsistent field use or images of wildly different sizes takes longer to tame. We build the import first precisely because that is where the unpleasant surprises live, and the design work runs alongside it."
+        }
+      ],
+      "closingH2": "Get More From the Buyers Already Visiting",
+      "related": [
+        "travel",
+        "website-design",
+        "superstore"
+      ]
+    },
+    {
+      "slug": "organic-food",
+      "file": "webapp-organic-food.html",
+      "livePath": "web-app/organic-food-website-development",
+      "group": "industry",
+      "icon": "leaf",
+      "nav": "Organic Food Websites",
+      "name": "Organic Food Website Development",
+      "title": "Organic Food and Farm Shop Website Development in Germany | CLS-Soft",
+      "description": "Online shops for organic producers, farm shops and box schemes: subscription deliveries, delivery windows by postcode, origin and certification data, and perishable stock handling.",
+      "tag": "Farm Shops, Box Schemes &amp; Delivery",
+      "h1": "Selling Organic Food Online Is a Logistics Problem Wearing a Shop Front",
+      "lead": "Fresh stock changes daily, deliveries run on fixed days, and customers buy the same box every week. A standard shop template fights all three. We build for them instead.",
+      "chips": [
+        {
+          "icon": "refresh-cw",
+          "title": "Subscriptions & Boxes",
+          "text": "Weekly or fortnightly boxes customers can pause, skip or change before a cut-off"
+        },
+        {
+          "icon": "truck",
+          "title": "Delivery Windows",
+          "text": "Delivery days by postcode with order cut-offs, so you never promise a slot you cannot drive"
+        },
+        {
+          "icon": "badge-check",
+          "title": "Origin & Certification",
+          "text": "Farm, region and organic certification shown on every product — the reason people pay more"
+        }
+      ],
+      "matrixEyebrow": "What an Organic Shop Needs",
+      "matrixH2": "Six Features a Generic Shop Template Will Not Give You",
+      "matrixLead": "Fresh produce breaks most of the assumptions built into standard e-commerce software.",
+      "matrix": [
+        {
+          "icon": "refresh-cw",
+          "h3": "Box Subscriptions",
+          "config": "Recurring orders with size and contents options, pause and skip, substitutions when a crop fails, and automatic charging before each delivery.",
+          "impact": "Predictable revenue and predictable picking."
+        },
+        {
+          "icon": "truck",
+          "h3": "Delivery Days by Postcode",
+          "config": "Delivery zones with fixed days, order cut-off times, minimum order values and a clear next-delivery date shown at checkout.",
+          "impact": "Customers only order what you can deliver."
+        },
+        {
+          "icon": "package",
+          "h3": "Perishable Stock",
+          "config": "Stock set per delivery day, seasonal availability windows, variable weights priced at picking and simple sold-out handling.",
+          "impact": "No orders for produce you do not have."
+        },
+        {
+          "icon": "leaf",
+          "h3": "Origin & Certification",
+          "config": "Farm, region, organic certification body, harvest window and farming method as structured fields on every product.",
+          "impact": "The story that justifies the price, on the page."
+        },
+        {
+          "icon": "wallet",
+          "h3": "Weights & Prices",
+          "config": "Price per kilo with estimated weight, basic price display, deposit items and the price adjustment when actual weight differs.",
+          "impact": "Honest pricing that is also legally correct."
+        },
+        {
+          "icon": "users",
+          "h3": "Customer Accounts",
+          "config": "Order history, repeat ordering in one click, saved delivery addresses and notes for the driver, and a self-service subscription page.",
+          "impact": "Weekly ordering takes a customer ten seconds."
+        }
+      ],
+      "flowEyebrow": "How We Build It",
+      "flowH2": "From Harvest Plan to Weekly Delivery Round",
+      "flow": [
+        {
+          "h3": "Range & Logistics Mapping",
+          "p": "We write down your delivery days, zones, cut-offs, box types and what happens when a crop does not arrive."
+        },
+        {
+          "h3": "Product & Subscription Model",
+          "p": "Products, variable weights, seasonal windows and box definitions built as data, then the shop built on top."
+        },
+        {
+          "h3": "Checkout & Picking Output",
+          "p": "Checkout with delivery slot selection, plus the picking and route lists your team needs on the morning of a round."
+        },
+        {
+          "h3": "Pilot Week & Launch",
+          "p": "One real delivery round run through the system end to end before you switch your customers over."
+        }
+      ],
+      "scenarioEyebrow": "The Weekly Cycle",
+      "scenarioH2": "Your Shop Has a Deadline Every Week, Not a Checkout Every Minute",
+      "scenarioLead": "Everything in the build serves the rhythm of the delivery round.",
+      "scenarioCols": [
+        {
+          "strong": "Before the Cut-Off",
+          "p": "Customers order, change or skip. Reminder emails land before the deadline, not after it."
+        },
+        {
+          "strong": "At the Cut-Off",
+          "p": "Orders freeze, subscriptions charge, and picking lists generate by route and by product."
+        },
+        {
+          "strong": "On the Round",
+          "p": "Drivers get the stops, customers get a delivery notice, and shortfalls become credits automatically."
+        }
+      ],
+      "stackEyebrow": "What It Runs On",
+      "stackH2": "A Shop Platform Bent Around Fresh Produce",
+      "stackLead": "Usually WooCommerce with purpose-built logic, because the standard subscription plugins assume a product that never runs out.",
+      "stack": [
+        {
+          "h3": "Commerce",
+          "p": "The shop layer, extended where fresh produce breaks the defaults.",
+          "items": [
+            "WooCommerce",
+            "Custom subscriptions",
+            "Variable weights",
+            "Seasonal availability"
+          ]
+        },
+        {
+          "h3": "Logistics",
+          "p": "Turning orders into a route your drivers can follow.",
+          "items": [
+            "Postcode zones",
+            "Delivery slots",
+            "Picking lists",
+            "Route export"
+          ]
+        },
+        {
+          "h3": "Customer Care",
+          "p": "The messages that stop the phone ringing on delivery morning.",
+          "items": [
+            "Cut-off reminders",
+            "Substitution notices",
+            "Delivery notifications",
+            "Self-service subscriptions"
+          ]
+        }
+      ],
+      "demoTag": "Delivery Model Workshop",
+      "demoH2": "Tell Us Your Delivery Days and We Will Show You the Shop That Fits Them",
+      "demoLead": "Bring your zones, your cut-offs, your box types and the awkward cases — the crop that fails, the customer who moves house, the week between Christmas and New Year. Those cases are the build.",
+      "demoBullets": [
+        "How your delivery days and cut-offs map to a checkout",
+        "A subscription model that survives a failed harvest",
+        "What your picking and route lists would look like",
+        "A realistic build scope and running cost"
+      ],
+      "faq": [
+        {
+          "q": "Can customers pause or skip a delivery?",
+          "a": "Yes, and it should be self-service, because the alternative is an email to your office every holiday season. Customers pause, skip a single week, change box size or swap contents up to the cut-off, all from their account. You see the adjusted numbers in the picking list, so a skipped box never gets packed."
+        },
+        {
+          "q": "How do you handle produce that is sold by weight?",
+          "a": "The product carries a price per kilo and an estimated weight, which is what the customer sees and is charged at checkout. If you weigh at picking, the order can be adjusted and the difference charged or credited before dispatch. Basic price display is handled properly, since that is a legal requirement rather than a nicety."
+        },
+        {
+          "q": "What happens when a crop fails?",
+          "a": "That case is designed in rather than improvised. You can mark a product unavailable for a delivery window, set a substitution rule for box contents, and the system notifies affected customers with what they are getting instead. Where no substitute exists, the amount is credited automatically rather than quietly kept."
+        },
+        {
+          "q": "Can the shop limit orders to our delivery area?",
+          "a": "Yes. Delivery zones are defined by postcode, each with its own delivery days, cut-off time, minimum order value and fee. A customer entering an address outside your zones is told so early rather than at the payment step, and you can collect their postcode to see where demand is building for a new round."
+        },
+        {
+          "q": "Do you provide picking and delivery lists?",
+          "a": "Yes, and they are usually what makes the system worth having. After the cut-off, the shop produces a list per route and a consolidated list per product for the packing bench, with customer notes and any substitutions marked. Routes can be exported for whichever navigation or delivery tool your drivers use."
+        },
+        {
+          "q": "Which platform do you use for this?",
+          "a": "Usually WooCommerce with purpose-built subscription and delivery logic. The off-the-shelf subscription plugins are written for products that never sell out and ship any day, which is the opposite of fresh produce. Building that layer ourselves is less work than fighting a plugin, and it leaves you with something that matches how you actually operate."
+        }
+      ],
+      "closingH2": "Build a Shop That Fits Your Delivery Round",
+      "related": [
+        "woocommerce",
+        "superstore",
+        "restaurant"
+      ]
+    },
+    {
+      "slug": "superstore",
+      "file": "webapp-superstore.html",
+      "livePath": "web-app/superstore-website-development",
+      "group": "industry",
+      "icon": "store",
+      "nav": "Superstore Websites",
+      "name": "Superstore & Grocery Website Development",
+      "title": "Supermarket and Superstore Website Development in Germany | CLS-Soft",
+      "description": "Online shops for supermarkets and superstores: large grocery catalogues, click and collect, delivery slot booking, substitutions, loyalty and in-store price synchronisation.",
+      "tag": "Grocery, Hypermarket &amp; Click-and-Collect",
+      "h1": "A Grocery Basket Has Forty Items, and Every One of Them Can Go Wrong",
+      "lead": "Nobody browses a supermarket site. They reorder last week's shop, add three things, pick a slot and leave. Build for that and the rest follows.",
+      "chips": [
+        {
+          "icon": "refresh-cw",
+          "title": "Reorder in One Tap",
+          "text": "Previous baskets, favourites and shopping lists — the fastest route to a full trolley"
+        },
+        {
+          "icon": "calendar-check",
+          "title": "Slot Booking",
+          "text": "Collection and delivery slots with live capacity, so you never oversell a van or a picker"
+        },
+        {
+          "icon": "database",
+          "title": "Price & Stock Sync",
+          "text": "Prices, promotions and stock from your till system, so the site matches the shelf"
+        }
+      ],
+      "matrixEyebrow": "What a Grocery Site Needs",
+      "matrixH2": "Six Systems That Make a Forty-Item Basket Work",
+      "matrixLead": "Grocery is the hardest e-commerce category. These are the parts that decide whether it functions.",
+      "matrix": [
+        {
+          "icon": "database",
+          "h3": "Large Catalogue Management",
+          "config": "Tens of thousands of articles with categories, brands, units, allergens and nutrition, imported and updated from your merchandise system.",
+          "impact": "The site shows what the shelf shows."
+        },
+        {
+          "icon": "search",
+          "h3": "Search That Finds Groceries",
+          "config": "Typo tolerance, synonyms, brand and generic matching, unit awareness and filters for diet, allergen and promotion.",
+          "impact": "Shoppers find milk without scrolling a category."
+        },
+        {
+          "icon": "refresh-cw",
+          "h3": "Reorder & Lists",
+          "config": "Previous orders, favourites, saved shopping lists and one-tap basket refill, plus a running basket total as items are added.",
+          "impact": "A weekly shop in two minutes, not twenty."
+        },
+        {
+          "icon": "calendar-check",
+          "h3": "Slots & Capacity",
+          "config": "Collection and delivery slots with picker and van capacity, cut-off times, slot fees and automatic release of unused slots.",
+          "impact": "Promises you can actually keep."
+        },
+        {
+          "icon": "package",
+          "h3": "Substitutions & Picking",
+          "config": "Customer substitution preferences per item, picker app or list, weight adjustment at picking and a final total confirmed before charging.",
+          "impact": "Fewer refunds and fewer complaints."
+        },
+        {
+          "icon": "percent",
+          "h3": "Promotions & Loyalty",
+          "config": "Multibuy offers, member prices, digital coupons and loyalty points that behave the same online as at the till.",
+          "impact": "One promotion engine, not two."
+        }
+      ],
+      "flowEyebrow": "How a Grocery Build Runs",
+      "flowH2": "From Till System to a Delivered Shop",
+      "flow": [
+        {
+          "h3": "Catalogue & Price Feed",
+          "p": "We start at the merchandise system: articles, prices, promotions, stock and units, and how often each must refresh."
+        },
+        {
+          "h3": "Fulfilment Model",
+          "p": "Store-picked or dark store, collection or delivery, picker and van capacity, slot lengths and cut-offs."
+        },
+        {
+          "h3": "Shop & Picking Build",
+          "p": "Storefront, search, slot booking and the picking workflow, tested with a real basket through to a real handover."
+        },
+        {
+          "h3": "Pilot Store, Then Roll Out",
+          "p": "One store live first with monitoring on the feeds and the slots, then the rest once the numbers hold."
+        }
+      ],
+      "scenarioEyebrow": "Where Grocery Projects Fail",
+      "scenarioH2": "The Website Is the Cheap Part",
+      "scenarioLead": "Online grocery fails in operations far more often than in software. We plan the operation with you before writing the shop.",
+      "scenarioCols": [
+        {
+          "strong": "Picking Capacity",
+          "p": "Slots must reflect how many baskets your staff can really pick in an hour, including the bad hours."
+        },
+        {
+          "strong": "Price Accuracy",
+          "p": "If the site and the shelf disagree, you pay for it in refunds and in trust. The feed comes first."
+        },
+        {
+          "strong": "Substitution Rules",
+          "p": "Out-of-stock items are normal in grocery. The customer's preference decides, not the picker's guess."
+        }
+      ],
+      "stackEyebrow": "What It Connects To",
+      "stackH2": "The Systems a Supermarket Already Runs",
+      "stackLead": "The online shop is a new channel onto existing operations, never a parallel business.",
+      "stack": [
+        {
+          "h3": "Merchandise & Till",
+          "p": "One source for articles, prices and promotions.",
+          "items": [
+            "ERP / merchandise sync",
+            "Price & promotion feed",
+            "Stock levels",
+            "Loyalty integration"
+          ]
+        },
+        {
+          "h3": "Fulfilment",
+          "p": "Turning baskets into picked, checked and handed-over orders.",
+          "items": [
+            "Picker workflow",
+            "Slot capacity",
+            "Weight adjustment",
+            "Collection handover"
+          ]
+        },
+        {
+          "h3": "Platform",
+          "p": "Chosen for catalogue size and traffic pattern rather than for familiarity.",
+          "items": [
+            "Magento / headless",
+            "Fast catalogue search",
+            "CDN & caching",
+            "Mobile-first storefront"
+          ]
+        }
+      ],
+      "demoTag": "Operations Fit Session",
+      "demoH2": "Before We Build the Shop, Let Us Check the Operation Can Carry It",
+      "demoLead": "Bring your catalogue size, your picking capacity and your till system. We will map a realistic slot plan and tell you what the first phase should cover — and what it should not.",
+      "demoBullets": [
+        "A slot plan based on your real picking capacity",
+        "How your price and stock feed would work",
+        "A substitution policy that reduces refunds",
+        "A phased scope with one pilot store first"
+      ],
+      "faq": [
+        {
+          "q": "Can the website show the same prices as our stores?",
+          "a": "That is the goal and it depends on your merchandise system. We take a scheduled feed of articles, prices, promotions and stock, and show the time of the last refresh so your staff know what the site is working from. Where stores price differently, the catalogue is set per store and the shopper picks their store before browsing."
+        },
+        {
+          "q": "How do you handle out-of-stock items?",
+          "a": "With customer-set substitution preferences rather than picker judgement: substitute with a similar item, substitute only within the same brand, or refund. The picker sees the preference, the customer is notified of what changed before handover, and anything not supplied is credited automatically rather than argued about at the door."
+        },
+        {
+          "q": "Do you build the picking side as well?",
+          "a": "Yes, and it matters more than the storefront. Pickers get a route-ordered list by aisle, scan or confirm items, record actual weights for loose produce, and mark substitutions as they go. The final total is confirmed after picking and charged then, which is how grocery payment has to work when weights vary."
+        },
+        {
+          "q": "What platform suits a supermarket catalogue?",
+          "a": "Usually Magento or a headless storefront with a dedicated search service, because tens of thousands of articles with frequent price changes are exactly the load that lighter platforms struggle with. We size this against your real article count and traffic, and we will say so if your catalogue is small enough that something simpler would do."
+        },
+        {
+          "q": "Can we start with click and collect only?",
+          "a": "That is usually the right first phase. Collection removes the van fleet, the route planning and the delivery slot complexity, while still proving the catalogue, the picking workflow and the customer behaviour. Delivery is then an extension of a working operation rather than two new problems launched at once."
+        },
+        {
+          "q": "How long does a grocery project take?",
+          "a": "A click-and-collect pilot for one store is typically three to four months, most of which goes into the catalogue feed and the picking workflow rather than the storefront. A multi-store rollout with delivery is a programme rather than a project, and we would plan it in phases with a pilot store live and measured before the second."
+        }
+      ],
+      "closingH2": "Plan Your Online Grocery Channel Properly",
+      "related": [
+        "ecommerce",
+        "organic-food",
+        "magento-adobe-ecommerce"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,807 @@
+/* custom.css — added by the static rebuild.
+   Loaded last, so the original styles-*.css stays untouched.
+   Colors come from the site's own CSS variables, with the values
+   measured in design/tokens.css as fallbacks. */
+
+.paypeople-site {
+  --pp-panel-bg: var(--color-background, #ffffff);
+  --pp-panel-fg: var(--foreground, #111933);
+  --pp-panel-muted: var(--muted-foreground, #464c61);
+  --pp-panel-border: var(--color-border, #a496e2);
+  --pp-panel-accent: var(--color-primary, #6730cc);
+  --pp-panel-hover: color-mix(in oklab, var(--pp-panel-accent) 8%, transparent);
+  --pp-panel-shadow: 0 18px 48px -12px rgb(17 25 51 / 22%);
+}
+
+/* ---------- header menus ----------
+   The whole mega-menu design is already in the copied stylesheet
+   (.mega-panel, .mega-groups, .mega-group[data-suite], .mega-link,
+   .mega-icon, .mega-cta, .mobile-panel, .mobile-row, .mobile-links …),
+   because the live site ships it. The original React header mounted a
+   panel only while it was open; this copy keeps every panel in the page
+   and toggles [hidden] instead, and .mega-panel / .mobile-panel set
+   display, which beats the [hidden] presentation hint. These three rules
+   give it back. Nothing else about the menu is ours. */
+
+.mega-panel[hidden],
+.mobile-panel[hidden],
+.mobile-links[hidden] {
+  display: none !important;
+}
+
+/* ---------- full-size image viewer ----------
+   The dialog itself is styled by the original stylesheet (.pr-viewer,
+   .pr-viewer-stage, .pr-viewer-img …). Only the pieces below were utility
+   classes that the copied CSS does not carry. */
+
+.pp-viewer-overlay,
+.pp-viewer-shell {
+  display: none;
+}
+
+.pp-viewer-overlay[data-state="open"] {
+  display: block;
+}
+
+.pp-viewer-shell[data-state="open"] {
+  display: flex;
+}
+
+.pp-viewer-shell {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  z-index: 51;
+  border: 1px solid var(--pp-panel-border);
+  border-radius: 8px;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 10%), 0 4px 6px -4px rgb(0 0 0 / 10%);
+}
+
+.pr-viewer-tools button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--pp-panel-border);
+  border-radius: 6px;
+  background: var(--pp-panel-bg);
+  color: var(--pp-panel-fg);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background-color .12s ease, color .12s ease;
+}
+
+.pr-viewer-tools button:hover,
+.pr-viewer-tools button:focus-visible {
+  background: var(--pp-panel-hover);
+  color: var(--pp-panel-accent);
+}
+
+.pp-viewer-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--pp-panel-fg);
+  cursor: pointer;
+}
+
+.pp-viewer-close:hover,
+.pp-viewer-close:focus-visible {
+  background: var(--pp-panel-hover);
+  color: var(--pp-panel-accent);
+}
+
+/* The image carries the zoom/pan transform; its own box stays fitted. */
+.pp-viewer-shell .pr-viewer-img {
+  transform-origin: center center;
+  will-change: transform;
+}
+
+/* ---------- mobile menu rows ----------
+   Each row is the original's Button component, so it carries the utility
+   classes that the copied stylesheet matches with
+   `.paypeople-site :is(button,a)[class*=rounded-md][class*=inline-flex]
+    { border-radius: 999px }`.
+   The row itself draws only a bottom border, so that radius renders as a
+   curved arc under every entry — paypeople.pk looks the same. Squared off
+   here at the owner's request, so the divider reads as a straight line.
+   This is a deliberate departure from the original. */
+
+.paypeople-site :is(button, a).mobile-row[class*="rounded-md"] {
+  /* same specificity as the rule above, and this file loads last */
+  border-radius: 0;
+}
+
+/* ---------- Hardware pages ----------
+   hardware.html, the six category pages, the ten product pages and
+   hardware-compare.html are ours (built by build-hardware.js), so unlike the
+   rest of the site they need their own rules. Everything below uses the
+   site's own variables, the same ones .paypeople-site sets above, so the
+   dark theme follows without a second set of colours. Site classes
+   (.pr-section, .site-container, .pr-intro, .pr-hero, .pill-btn, .pr-vs-t,
+   .pr-points, .pr-grad, .pr-pill) do the rest. */
+
+.hw-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px 0;
+  font-size: 13px;
+  color: var(--pp-panel-muted);
+}
+
+.hw-crumbs > * + *::before {
+  content: "/";
+  margin-right: 6px;
+  color: var(--pp-panel-border);
+}
+
+.hw-crumbs a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.hw-crumbs a:hover {
+  color: var(--pp-panel-accent);
+}
+
+/* ---------- category chips ---------- */
+
+.hw-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+}
+
+.hw-chips a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border: 1px solid var(--pp-panel-border);
+  border-radius: 999px;
+  color: var(--pp-panel-fg);
+  font-size: 13.5px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color .12s ease, color .12s ease, border-color .12s ease;
+}
+
+.hw-chips a span {
+  min-width: 20px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--pp-panel-hover);
+  font-size: 12px;
+  text-align: center;
+}
+
+.hw-chips a:hover,
+.hw-chips a:focus-visible {
+  border-color: var(--pp-panel-accent);
+  color: var(--pp-panel-accent);
+}
+
+.hw-chips a.is-active {
+  background: var(--pp-panel-accent);
+  border-color: var(--pp-panel-accent);
+  color: var(--color-primary-foreground, #fff);
+}
+
+.hw-chips a.is-active span {
+  background: rgb(255 255 255 / 22%);
+}
+
+/* ---------- product grid ---------- */
+
+.hw-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hw-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid var(--pp-panel-border);
+  border-radius: 20px;
+  background: var(--pp-panel-bg);
+  color: inherit;
+  text-decoration: none;
+  overflow: hidden;
+  transition: border-color .14s ease, box-shadow .14s ease, transform .14s ease;
+}
+
+.hw-card:hover,
+.hw-card:focus-visible {
+  border-color: var(--pp-panel-accent);
+  box-shadow: var(--pp-panel-shadow);
+  transform: translateY(-2px);
+}
+
+.hw-card-shot {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  padding: 18px;
+  background: var(--pp-panel-hover);
+}
+
+.hw-card-shot img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.hw-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  padding: 16px 18px 4px;
+}
+
+.hw-card-model {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--pp-panel-accent);
+}
+
+.hw-card-body strong {
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.hw-card-body small {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--pp-panel-muted);
+}
+
+.hw-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.hw-card-tags span {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--pp-panel-hover);
+  font-size: 11.5px;
+  font-weight: 650;
+  color: var(--pp-panel-muted);
+}
+
+.hw-card-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 18px 16px;
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--pp-panel-accent);
+}
+
+.hw-card:hover .hw-card-go svg {
+  translate: 3px 0;
+}
+
+.hw-card-go svg {
+  transition: translate .14s ease;
+}
+
+/* ---------- product page lead ---------- */
+
+.hw-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.hw-stage {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  padding: 28px;
+  border: 1px solid var(--pp-panel-border);
+  border-radius: 24px;
+  background: var(--pp-panel-hover);
+}
+
+.hw-stage img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.hw-shots {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.hw-shot {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  padding: 6px;
+  border: 1px solid var(--pp-panel-border);
+  border-radius: 12px;
+  background: var(--pp-panel-bg);
+  cursor: pointer;
+}
+
+.hw-shot img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.hw-shot.is-active,
+.hw-shot:hover,
+.hw-shot:focus-visible {
+  border-color: var(--pp-panel-accent);
+}
+
+.hw-tagline {
+  font-size: 17px;
+  font-weight: 650;
+  color: var(--pp-panel-accent);
+}
+
+.hw-quick {
+  display: grid;
+  gap: 0;
+  margin: 22px 0;
+  border: 1px solid var(--pp-panel-border);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.hw-quick > div {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 16px;
+  padding: 11px 16px;
+}
+
+.hw-quick > div + div {
+  border-top: 1px solid var(--pp-panel-border);
+}
+
+.hw-quick dt {
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--pp-panel-muted);
+}
+
+.hw-quick dd {
+  margin: 0;
+  font-size: 14px;
+}
+
+.hw-brandnote {
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--pp-panel-muted);
+}
+
+.hw-points {
+  max-width: 880px;
+}
+
+/* ---------- how it flows into payroll ---------- */
+
+.hw-flow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hw-flow li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px;
+  border: 1px solid var(--pp-panel-border);
+  border-radius: 16px;
+  background: var(--pp-panel-bg);
+}
+
+.hw-flow strong {
+  font-size: 13px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--pp-panel-accent);
+}
+
+.hw-flow span {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--pp-panel-muted);
+}
+
+/* ---------- spec and compare tables ---------- */
+
+.hw-specs th[scope="row"] {
+  width: 36%;
+  white-space: normal;
+}
+
+.hw-note {
+  margin-top: 14px;
+  font-size: 12.5px;
+  color: var(--pp-panel-muted);
+}
+
+.hw-table-wrap {
+  overflow-x: auto;
+}
+
+.hw-empty {
+  padding: 28px;
+  border: 1px dashed var(--pp-panel-border);
+  border-radius: 16px;
+  text-align: center;
+  color: var(--pp-panel-muted);
+}
+
+.hw-cmp {
+  min-width: 640px;
+}
+
+.hw-cmp-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.hw-cmp-head img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.hw-cmp-head a {
+  color: var(--pp-panel-accent);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.hw-cmp tr.is-diff {
+  background: var(--pp-panel-hover);
+}
+
+.hw-diff {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: var(--pp-panel-accent);
+  color: var(--color-primary-foreground, #fff);
+  font-size: 10.5px;
+  font-weight: 650;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+/* ---------- compare picker ---------- */
+
+.hw-picker-status {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--pp-panel-accent);
+}
+
+.hw-pick-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.hw-pick {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 100%;
+  padding: 10px 14px 10px 10px;
+  border: 1px solid var(--pp-panel-border);
+  border-radius: 14px;
+  background: var(--pp-panel-bg);
+  cursor: pointer;
+  transition: border-color .12s ease, background-color .12s ease;
+}
+
+.hw-pick:hover {
+  border-color: var(--pp-panel-accent);
+}
+
+.hw-pick.is-picked {
+  border-color: var(--pp-panel-accent);
+  background: var(--pp-panel-hover);
+}
+
+.hw-pick.is-disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.hw-pick input {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--pp-panel-accent);
+}
+
+.hw-pick-shot {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+}
+
+.hw-pick-shot img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.hw-pick-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.hw-pick-body strong {
+  font-size: 14px;
+}
+
+.hw-pick-body small {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--pp-panel-muted);
+}
+
+/* Product shots are photographed on white; multiply keeps them sitting on the
+   tinted tile in light mode, but it would black them out on a dark surface. */
+.paypeople-site.dark .hw-card-shot img,
+.paypeople-site.dark .hw-stage img,
+.paypeople-site.dark .hw-shot img,
+.paypeople-site.dark .hw-pick-shot img,
+.paypeople-site.dark .hw-cmp-head img,
+[data-theme="dark"] .hw-card-shot img,
+[data-theme="dark"] .hw-stage img,
+[data-theme="dark"] .hw-shot img,
+[data-theme="dark"] .hw-pick-shot img,
+[data-theme="dark"] .hw-cmp-head img {
+  mix-blend-mode: normal;
+  border-radius: 8px;
+  background: #fff;
+}
+
+@media (max-width: 900px) {
+  .hw-lead {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hw-quick > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+
+  .hw-shot {
+    width: 64px;
+    height: 64px;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Web App pages (webapp.html and webapp-*.html)
+   The pages reuse the Solutions layout (main.imp), so only two things are new:
+   a static chip list for the "what we build with" lists, and a breadcrumb that
+   has to survive sitting inside the dark hero.
+   Generated by build-webapp.js — do not hand-edit those pages.
+--------------------------------------------------------------------------- */
+.wa-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wa-chips li {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border: 1px solid var(--pp-panel-border);
+  border-radius: 999px;
+  background: var(--pp-panel-soft, transparent);
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.2;
+  color: var(--pp-panel-muted);
+}
+
+.wa-page .imp-hero .hw-crumbs {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  color: oklch(98% 0.01 270 / 0.72);
+}
+
+.wa-page .imp-hero .hw-crumbs > * + *::before {
+  color: oklch(98% 0.01 270 / 0.45);
+}
+
+.wa-page .imp-hero .hw-crumbs a:hover {
+  color: oklch(100% 0 0);
+}
+
+.wa-page .imp-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+}
+
+/* Pricing packages (pricing.html) — generated by build-pricing.js.
+   The copied CSS already styles .prc-finder, .prc-plan, .prc-price and
+   .prc-table; it only sized .prc-plans for three cards and never defined the
+   tick/cross spans the table markup uses. These rules fill those gaps using
+   the same variables, and add the two controls this page needed: the package
+   tab list reuses .prc-finder-opts, so only the four-card grid, the "/ year"
+   suffix, the Show-more button and the fine print are new. */
+.prc-plans[data-n="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (width <= 1180px) {
+  .prc-plans[data-n="4"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (width <= 700px) {
+  .prc-plans[data-n="4"] { grid-template-columns: 1fr; }
+}
+
+/* The annual figure carries a smaller "/ year" suffix inside the same strong. */
+.prc-price strong span { font-size: 1rem; font-weight: 650; color: var(--muted-foreground); }
+
+/* Extra features, revealed by the Show-more button. */
+.prc-plan .prc-extra { margin-top: .72rem; }
+.prc-more {
+  align-self: flex-start;
+  min-height: 36px;
+  padding: .4rem .9rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--foreground);
+  font-size: .82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s, border-color .2s, color .2s;
+}
+.prc-more:hover { border-color: var(--primary); }
+.prc-more:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+/* The copied CSS styles .prc-table .yes/.no, but the markup writes
+   .prc-yes/.prc-no — same intent, same values. */
+.prc-table .prc-yes { color: var(--primary); display: inline; }
+.prc-table .prc-no { color: var(--muted-foreground); opacity: .65; display: inline; }
+
+/* Currency, tax and quote notes under each generated section. */
+.prc-fine {
+  margin: 1.5rem 0 0;
+  color: var(--muted-foreground);
+  font-size: .84rem;
+  line-height: 1.6;
+  max-width: 68ch;
+}
+.prc-fine.prc-center { max-width: 68ch; }
+
+/* At four across, the longest support line wraps to a third row, which pushed
+   that card's price out of line with the rest. The copied CSS already reserves
+   two rows (.prc-note{min-height:3.1em}); this reserves three in this layout so
+   the four price blocks stay on one line. */
+@media (width > 700px) {
+  .prc-plans[data-n="4"] .prc-note { min-height: 4.7em; }
+}
+
+/* ── Language switcher (DE / EN) ──────────────────────────────────────────
+   Generated into the header by build-i18n-partials.js. Sits in the top bar
+   just before the Log in link. Neutral pill that works in light and dark. */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  border: 1px solid var(--border, #a496e2);
+  border-radius: 9999px;
+  padding: 2px;
+  line-height: 1;
+}
+.lang-switch .lang-opt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  padding: 4px 8px;
+  border-radius: 9999px;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+  color: var(--muted-foreground, #464c61);
+  cursor: pointer;
+  transition: background-color .15s, color .15s;
+}
+.lang-switch a.lang-opt:hover {
+  color: var(--foreground, #111933);
+  background: color-mix(in srgb, var(--primary, #6730cc) 10%, transparent);
+}
+.lang-switch .lang-opt.is-active {
+  color: #fff;
+  background: var(--primary, #6730cc);
+  cursor: default;
+}
+/* A touch tighter on small screens, where the top bar is crowded. */
+@media (width <= 600px) {
+  .lang-switch .lang-opt { min-width: 1.75rem; padding: 4px 6px; font-size: 12px; }
+}
+/* Dark theme: the site sets its own variables on .paypeople-site[data-theme]. */
+.paypeople-site[data-theme="dark"] .lang-switch {
+  border-color: color-mix(in srgb, #fff 22%, transparent);
+}
+.paypeople-site[data-theme="dark"] .lang-switch .lang-opt {
+  color: color-mix(in srgb, #fff 70%, transparent);
+}
+.paypeople-site[data-theme="dark"] .lang-switch a.lang-opt:hover {
+  color: #fff;
+  background: color-mix(in srgb, #fff 12%, transparent);
+}

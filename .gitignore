@@ -1,0 +1,10 @@
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+*.log
+
+# Local tooling scratch (not part of the deployed site)
+.claude/
+
+# Unreferenced leftover archive (94 MB, nothing on the site links to it)
+assets/images.zip
